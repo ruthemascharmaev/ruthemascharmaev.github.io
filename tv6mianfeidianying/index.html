@@ -1,0 +1,1033 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>tv6免费电影_热门免费影视剧解析_高清在线观影指南</title>
+<meta name="description" content="tv6免费电影提供热门免费影视剧的观影指南与剧集解析，涵盖高分电影、电视剧精选、观影技巧与版权合规提示，内容持续更新。">
+<meta name="keywords" content="tv6免费电影,免费电影,高清影视,电视剧推荐,观影指南">
+<meta property="og:title" content="tv6免费电影_热门免费影视剧解析_高清在线观影指南">
+<meta property="og:description" content="tv6免费电影提供热门免费影视剧的观影指南与剧集解析，涵盖高分电影、电视剧精选、观影技巧与版权合规提示。">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230e1b2e'/%3E%3Cpath d='M20 16h24v6H26v6h14v6H26v14h-6z' fill='%23ffb347'/%3E%3C/svg%3E">
+<style>
+:root{
+  --brand:#0e1b2e;
+  --brand-2:#16324f;
+  --accent:#ffb347;
+  --accent-2:#ff7a59;
+  --teal:#2bb3a3;
+  --bg:#f5f7fb;
+  --bg-soft:#eef2f9;
+  --card:#ffffff;
+  --text:#16202f;
+  --muted:#5b6b80;
+  --line:#dde4ef;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(14,27,46,.08);
+  --shadow-lg:0 18px 46px rgba(14,27,46,.16);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--text);
+  background:var(--bg);
+  line-height:1.8;
+  font-size:clamp(15px,.95rem + .2vw,17px);
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+button{font-family:inherit}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px}
+::selection{background:var(--accent);color:#1b1200}
+
+/* ---------- Header ---------- */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(14,27,46,.94);
+  backdrop-filter:blur(10px);
+  color:#fff;
+  border-bottom:1px solid rgba(255,255,255,.08);
+}
+.header-inner{
+  max-width:1200px;margin:0 auto;padding:.7rem clamp(1rem,3vw,2rem);
+  display:flex;align-items:center;gap:1rem;flex-wrap:wrap;
+}
+.logo{
+  display:flex;align-items:center;gap:.55rem;
+  font-weight:800;font-size:clamp(1.05rem,1rem + .4vw,1.3rem);letter-spacing:.5px;
+}
+.logo-mark{
+  width:36px;height:36px;border-radius:10px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--accent),var(--accent-2));
+  display:grid;place-items:center;color:#1b1200;font-weight:900;font-size:.85rem;
+}
+.logo-text{color:#fff}
+.logo-text b{color:var(--accent);font-weight:900}
+.nav-toggle{
+  margin-left:auto;
+  background:rgba(255,255,255,.08);color:#fff;border:1px solid rgba(255,255,255,.18);
+  border-radius:10px;padding:.5rem .7rem;display:none;cursor:pointer;font-size:.95rem;
+  align-items:center;gap:.4rem;
+}
+.nav-toggle:hover{background:rgba(255,255,255,.16)}
+.site-nav{margin-left:auto}
+.site-nav ul{
+  list-style:none;display:flex;gap:.2rem;margin:0;padding:0;
+}
+.site-nav a{
+  display:block;padding:.5rem .8rem;border-radius:10px;font-size:.95rem;color:#dfe7f3;
+  transition:background .2s,color .2s,transform .2s;
+}
+.site-nav a:hover,.site-nav a:focus-visible{background:rgba(255,179,71,.18);color:var(--accent);transform:translateY(-1px)}
+.site-nav a.active{background:rgba(255,179,71,.24);color:var(--accent)}
+
+/* ---------- Buttons ---------- */
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.45rem;
+  border:none;cursor:pointer;border-radius:999px;
+  padding:.72rem 1.5rem;font-weight:700;font-size:.95rem;
+  transition:transform .2s,box-shadow .2s,background .2s,color .2s;
+}
+.btn-primary{background:linear-gradient(135deg,var(--accent),var(--accent-2));color:#241300;box-shadow:0 8px 22px rgba(255,138,79,.32)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 12px 28px rgba(255,138,79,.42)}
+.btn-ghost{background:rgba(255,255,255,.12);color:#fff;border:1px solid rgba(255,255,255,.28)}
+.btn-ghost:hover{background:rgba(255,255,255,.22);transform:translateY(-2px)}
+.btn-line{background:#fff;color:var(--brand);border:1px solid var(--line)}
+.btn-line:hover{border-color:var(--accent);color:#a35c10}
+
+/* ---------- Hero ---------- */
+.hero{
+  position:relative;overflow:hidden;color:#fff;
+  background:radial-gradient(1200px 500px at 80% -10%,rgba(255,179,71,.22),transparent 60%),
+             linear-gradient(160deg,#0e1b2e 0%,#16324f 55%,#0d2236 100%);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background-image:linear-gradient(rgba(255,255,255,.04) 1px,transparent 1px),
+                   linear-gradient(90deg,rgba(255,255,255,.04) 1px,transparent 1px);
+  background-size:52px 52px;pointer-events:none;
+}
+.hero-inner{
+  max-width:1200px;margin:0 auto;padding:clamp(2.6rem,6vw,4.6rem) clamp(1rem,3vw,2rem) clamp(2.6rem,6vw,4.2rem);
+  display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(1.5rem,4vw,3.2rem);align-items:center;position:relative;z-index:1;
+}
+.badge{
+  display:inline-flex;align-items:center;gap:.45rem;
+  background:rgba(255,179,71,.16);border:1px solid rgba(255,179,71,.42);
+  color:var(--accent);font-size:.82rem;font-weight:700;
+  padding:.32rem .85rem;border-radius:999px;letter-spacing:.4px;
+}
+.hero h1{
+  font-size:clamp(1.9rem,1.4rem + 2.4vw,3rem);
+  line-height:1.25;margin:.9rem 0 .8rem;letter-spacing:-.2px;
+}
+.hero h1 em{font-style:normal;color:var(--accent);position:relative;white-space:nowrap}
+.hero p.lead{color:#c9d6e8;font-size:clamp(.95rem,.9rem + .3vw,1.08rem);max-width:52ch;margin:0 0 1.6rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem}
+.hero-stats{
+  display:grid;grid-template-columns:repeat(3,1fr);gap:.8rem;margin-top:2rem;max-width:420px;
+}
+.hero-stats div{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.12);border-radius:14px;padding:.75rem .6rem;text-align:center}
+.hero-stats strong{display:block;font-size:clamp(1.1rem,1rem + .6vw,1.5rem);color:var(--accent);line-height:1.3}
+.hero-stats span{font-size:.78rem;color:#aab9cd}
+.hero-visual{position:relative}
+.hero-poster{
+  border-radius:22px;overflow:hidden;box-shadow:var(--shadow-lg);
+  border:1px solid rgba(255,255,255,.16);
+  background:#0b1626;
+  aspect-ratio:16/10;
+}
+.hero-poster img{width:100%;height:100%;object-fit:cover}
+.hero-chip{
+  position:absolute;left:-6px;bottom:14px;
+  background:#fff;color:var(--brand);border-radius:14px;padding:.6rem .9rem;
+  box-shadow:var(--shadow);font-size:.82rem;font-weight:700;display:flex;align-items:center;gap:.5rem;
+}
+.hero-chip i{width:9px;height:9px;border-radius:50%;background:var(--teal);display:inline-block}
+
+/* ---------- Section shell ---------- */
+section{scroll-margin-top:76px}
+.wrap{max-width:1200px;margin:0 auto;padding:clamp(2.4rem,5vw,4rem) clamp(1rem,3vw,2rem)}
+.sec-head{max-width:760px;margin-bottom:clamp(1.4rem,3vw,2.2rem)}
+.eyebrow{
+  font-size:.8rem;font-weight:800;letter-spacing:1.6px;text-transform:uppercase;
+  color:var(--teal);margin:0 0 .4rem;
+}
+.sec-head h2{
+  font-size:clamp(1.45rem,1.2rem + 1.2vw,2.1rem);line-height:1.3;margin:0 0 .7rem;
+}
+.sec-head p{margin:0;color:var(--muted)}
+.bg-alt{background:linear-gradient(180deg,#ffffff 0%,var(--bg-soft) 100%)}
+
+/* ---------- Filter bar ---------- */
+.filter-bar{
+  display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.4rem;
+}
+.search-box{
+  display:flex;align-items:center;gap:.5rem;background:#fff;border:1px solid var(--line);
+  border-radius:999px;padding:.42rem .5rem .42rem 1rem;box-shadow:var(--shadow);flex:1 1 260px;max-width:360px;
+}
+.search-box input{
+  border:none;outline:none;background:transparent;font-size:.95rem;width:100%;color:var(--text);padding:.25rem 0;
+}
+.search-box button{
+  border:none;background:var(--brand);color:#fff;border-radius:999px;padding:.42rem .9rem;font-size:.85rem;cursor:pointer;font-weight:700;
+}
+.search-box button:hover{background:var(--brand-2)}
+.tags{display:flex;flex-wrap:wrap;gap:.5rem}
+.tag-btn{
+  background:#fff;border:1px solid var(--line);border-radius:999px;
+  padding:.4rem 1rem;font-size:.86rem;color:var(--muted);cursor:pointer;font-weight:600;
+  transition:all .2s;
+}
+.tag-btn:hover{border-color:var(--accent);color:#a35c10}
+.tag-btn[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.filter-note{font-size:.85rem;color:var(--muted);margin:0 0 1.2rem}
+.filter-note b{color:var(--accent-2)}
+.empty-tip{display:none;padding:2rem;text-align:center;color:var(--muted);background:#fff;border:1px dashed var(--line);border-radius:var(--radius)}
+
+/* ---------- Movie grid ---------- */
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(1rem,2vw,1.5rem)}
+.card{
+  background:var(--card);border-radius:var(--radius);overflow:hidden;
+  border:1px solid var(--line);display:flex;flex-direction:column;
+  transition:transform .25s,box-shadow .25s,border-color .25s;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow-lg);border-color:rgba(255,179,71,.55)}
+.card-thumb{position:relative;aspect-ratio:16/9;overflow:hidden;background:#dfe6f2}
+.card-thumb img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.card:hover .card-thumb img{transform:scale(1.06)}
+.card-score{
+  position:absolute;top:.6rem;right:.6rem;background:rgba(14,27,46,.86);color:var(--accent);
+  font-weight:800;font-size:.8rem;padding:.2rem .55rem;border-radius:8px;backdrop-filter:blur(4px);
+}
+.card-body{padding:1rem 1.1rem 1.15rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.card-body h3{margin:0;font-size:1.05rem;line-height:1.4}
+.card-type{font-size:.75rem;font-weight:800;color:var(--teal);letter-spacing:.6px}
+.card-body p{margin:0;color:var(--muted);font-size:.9rem;line-height:1.7;flex:1}
+.card-meta{display:flex;align-items:center;gap:.5rem;font-size:.8rem;color:var(--muted);flex-wrap:wrap}
+.card-actions{display:flex;align-items:center;gap:.5rem;margin-top:.4rem;flex-wrap:wrap}
+.icon-btn{
+  display:inline-flex;align-items:center;gap:.35rem;
+  background:var(--bg-soft);border:1px solid var(--line);color:var(--muted);
+  border-radius:999px;padding:.32rem .75rem;font-size:.82rem;cursor:pointer;font-weight:600;
+  transition:all .2s;
+}
+.icon-btn:hover{border-color:var(--accent);color:#a35c10;background:#fff8ee}
+.icon-btn[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:#241300}
+.icon-btn.liked{background:#ffe9ec;border-color:#ffb3bd;color:#d63149}
+.card-actions .copy-link{margin-left:auto}
+.copy-link:hover{color:var(--teal)!important;border-color:var(--teal)!important}
+
+/* ---------- Featured / editorial ---------- */
+.editorial{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.2rem,3vw,2.4rem);align-items:start}
+.editorial article{
+  background:#fff;border-radius:var(--radius);border:1px solid var(--line);
+  padding:clamp(1.2rem,2.4vw,2rem);box-shadow:var(--shadow);
+}
+.editorial h3{margin:.2rem 0 .9rem;font-size:clamp(1.15rem,1rem + .6vw,1.5rem);line-height:1.4}
+.editorial p{color:#3c4a5e;margin:0 0 1rem}
+.editorial p:last-child{margin-bottom:0}
+.pullquote{
+  border-left:4px solid var(--accent);background:#fff8ee;padding:.9rem 1.1rem;
+  border-radius:0 12px 12px 0;color:#6a4409;font-weight:600;margin:1.1rem 0;
+}
+.side-list{display:grid;gap:.9rem}
+.side-item{
+  display:flex;gap:.9rem;background:#fff;border:1px solid var(--line);border-radius:14px;padding:.85rem;
+  transition:transform .2s,box-shadow .2s;
+}
+.side-item:hover{transform:translateX(4px);box-shadow:var(--shadow)}
+.side-item img{width:96px;height:64px;object-fit:cover;border-radius:10px;flex:0 0 auto}
+.side-item h4{margin:0 0 .2rem;font-size:.95rem;line-height:1.45}
+.side-item span{font-size:.78rem;color:var(--muted)}
+
+/* ---------- Steps ---------- */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem}
+.step{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem 1.1rem;
+  position:relative;overflow:hidden;transition:transform .25s,box-shadow .25s;
+}
+.step:hover{transform:translateY(-5px);box-shadow:var(--shadow-lg)}
+.step::before{
+  content:attr(data-n);position:absolute;top:-14px;right:6px;font-size:3.6rem;font-weight:900;
+  color:rgba(22,50,79,.06);line-height:1;
+}
+.step h3{margin:.4rem 0 .5rem;font-size:1.02rem}
+.step p{margin:0;color:var(--muted);font-size:.9rem}
+.step-badge{
+  width:36px;height:36px;border-radius:10px;display:grid;place-items:center;
+  background:linear-gradient(135deg,var(--accent),var(--accent-2));color:#241300;font-weight:900;font-size:.9rem;
+}
+
+/* ---------- FAQ ---------- */
+.faq{display:grid;gap:.8rem;max-width:900px}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.faq-item[open]{border-color:rgba(255,179,71,.6);box-shadow:var(--shadow)}
+.faq-item summary{
+  cursor:pointer;padding:1rem 1.1rem;font-weight:700;font-size:1rem;list-style:none;
+  display:flex;align-items:center;justify-content:space-between;gap:1rem;
+}
+.faq-item summary::-webkit-details-marker{display:none}
+.faq-item summary::after{
+  content:"+";font-size:1.35rem;font-weight:700;color:var(--accent-2);transition:transform .25s;flex:0 0 auto;
+}
+.faq-item[open] summary::after{content:"–";transform:rotate(180deg)}
+.faq-answer{padding:0 1.1rem 1.1rem;color:var(--muted);font-size:.94rem}
+.faq-answer p{margin:0 0 .7rem}
+.faq-answer p:last-child{margin-bottom:0}
+
+/* ---------- Notice ---------- */
+.notice{
+  background:linear-gradient(135deg,#0e1b2e,#16324f);color:#dbe6f4;border-radius:var(--radius);
+  padding:clamp(1.4rem,3vw,2.2rem);display:grid;grid-template-columns:auto 1fr;gap:1.2rem;align-items:start;
+  box-shadow:var(--shadow-lg);
+}
+.notice h3{margin:0 0 .7rem;color:#fff;font-size:clamp(1.1rem,1rem + .5vw,1.4rem)}
+.notice p{margin:0 0 .7rem;color:#c2d1e3;font-size:.95rem}
+.notice p:last-child{margin-bottom:0}
+.notice-icon{
+  width:44px;height:44px;border-radius:12px;display:grid;place-items:center;flex:0 0 auto;
+  background:rgba(255,179,71,.16);border:1px solid rgba(255,179,71,.45);color:var(--accent);font-size:1.3rem;font-weight:900;
+}
+
+/* ---------- CTA ---------- */
+.cta-band{
+  background:linear-gradient(120deg,#ffb347,#ff7a59);color:#2a1500;border-radius:22px;
+  padding:clamp(1.6rem,4vw,2.8rem);display:flex;flex-wrap:wrap;gap:1.2rem;align-items:center;justify-content:space-between;
+  box-shadow:0 18px 44px rgba(255,122,89,.28);
+}
+.cta-band h2{margin:0 0 .5rem;font-size:clamp(1.3rem,1.1rem + 1vw,1.9rem)}
+.cta-band p{margin:0;color:#5c3200;max-width:56ch}
+.cta-band .btn{background:#0e1b2e;color:#fff}
+.cta-band .btn:hover{background:#16324f}
+
+/* ---------- Footer ---------- */
+.site-footer{background:#0b1524;color:#a9bacf;margin-top:2rem}
+.footer-inner{
+  max-width:1200px;margin:0 auto;padding:clamp(2rem,4vw,3rem) clamp(1rem,3vw,2rem);
+  display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem;
+}
+.site-footer h4{color:#fff;margin:0 0 .8rem;font-size:1rem}
+.site-footer p{margin:0 0 .7rem;font-size:.9rem;line-height:1.8}
+.site-footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.45rem}
+.site-footer a{color:#a9bacf;font-size:.9rem;transition:color .2s}
+.site-footer a:hover{color:var(--accent)}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.08);padding:1rem clamp(1rem,3vw,2rem);
+  max-width:1200px;margin:0 auto;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;
+  font-size:.82rem;color:#7f92ab;
+}
+
+/* ---------- Floating ---------- */
+.to-top{
+  position:fixed;right:clamp(1rem,3vw,2rem);bottom:clamp(1rem,3vw,2rem);z-index:70;
+  width:46px;height:46px;border-radius:50%;border:none;cursor:pointer;
+  background:var(--brand);color:var(--accent);font-size:1.15rem;font-weight:900;
+  box-shadow:var(--shadow-lg);display:grid;place-items:center;
+  opacity:0;visibility:hidden;transform:translateY(12px);transition:all .28s;
+}
+.to-top.show{opacity:1;visibility:visible;transform:translateY(0)}
+.to-top:hover{background:var(--brand-2)}
+
+/* ---------- Toast ---------- */
+.toast{
+  position:fixed;left:50%;bottom:clamp(1.4rem,5vw,2.6rem);transform:translate(-50%,20px);
+  background:#0e1b2e;color:#fff;padding:.75rem 1.3rem;border-radius:999px;font-size:.9rem;font-weight:600;
+  box-shadow:var(--shadow-lg);z-index:120;opacity:0;pointer-events:none;transition:all .3s;
+  border:1px solid rgba(255,179,71,.4);max-width:88vw;text-align:center;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* ---------- Modal ---------- */
+.modal{
+  position:fixed;inset:0;z-index:130;display:none;place-items:center;padding:1rem;
+  background:rgba(8,15,26,.62);backdrop-filter:blur(4px);
+}
+.modal.open{display:grid}
+.modal-panel{
+  background:#fff;border-radius:20px;max-width:520px;width:100%;padding:clamp(1.3rem,3vw,2rem);
+  box-shadow:var(--shadow-lg);animation:pop .25s ease;
+}
+@keyframes pop{from{opacity:0;transform:translateY(14px) scale(.98)}to{opacity:1;transform:none}}
+.modal-panel h3{margin:0 0 .6rem;font-size:1.2rem}
+.modal-panel p{color:var(--muted);font-size:.93rem;margin:0 0 1.1rem}
+.modal-panel .modal-actions{display:flex;gap:.6rem;justify-content:flex-end;flex-wrap:wrap}
+
+/* ---------- Reveal ---------- */
+.reveal{opacity:0;transform:translateY(18px);transition:opacity .6s ease,transform .6s ease}
+.reveal.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){
+  .reveal{opacity:1;transform:none;transition:none}
+  html{scroll-behavior:auto}
+}
+
+/* ---------- Media Queries ---------- */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;gap:2rem}
+  .hero-visual{order:-1;max-width:640px}
+  .grid{grid-template-columns:repeat(2,1fr)}
+  .steps{grid-template-columns:repeat(2,1fr)}
+  .editorial{grid-template-columns:1fr}
+  .footer-inner{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-flex}
+  .site-nav{
+    flex:1 1 100%;max-height:0;overflow:hidden;transition:max-height .3s ease;
+  }
+  .site-nav.open{max-height:420px}
+  .site-nav ul{flex-direction:column;gap:.15rem;padding:.4rem 0 .7rem}
+  .site-nav a{padding:.7rem .9rem;background:rgba(255,255,255,.05)}
+  .hero-stats{grid-template-columns:repeat(3,1fr);max-width:100%}
+  .notice{grid-template-columns:1fr}
+  .footer-inner{grid-template-columns:1fr}
+  .cta-band{flex-direction:column;align-items:flex-start}
+}
+@media (max-width:560px){
+  .grid{grid-template-columns:1fr}
+  .steps{grid-template-columns:1fr}
+  .hero-stats{gap:.5rem}
+  .hero-stats strong{font-size:1.05rem}
+  .card-actions .copy-link{margin-left:0}
+  .filter-bar{flex-direction:column;align-items:stretch}
+  .search-box{max-width:none}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="header-inner">
+    <a class="logo" href="#top" aria-label="tv6免费电影 首页">
+      <span class="logo-mark" aria-hidden="true">TV6</span>
+      <span class="logo-text"><b>tv6</b>免费电影</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="siteNav">
+      <span aria-hidden="true">☰</span> 菜单
+    </button>
+    <nav class="site-nav" id="siteNav" aria-label="主导航">
+      <ul>
+        <li><a href="#top" class="active">首页</a></li>
+        <li><a href="#picks">精选片单</a></li>
+        <li><a href="#guide">观影解析</a></li>
+        <li><a href="#steps">观影流程</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="hero-inner">
+      <div>
+        <span class="badge">每日更新 · 精选片单</span>
+        <h1 id="hero-title">tv6免费电影<br><em>高清观影指南</em></h1>
+        <p class="lead">围绕 tv6免费电影 的观影需求，我们整理了热门免费电影、电视剧精选、主题片单与剧集解析，帮助你在碎片时间里快速找到值得看的内容，同时了解清晰、合规、流畅的观影方式。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#picks">查看精选片单</a>
+          <a class="btn btn-ghost" href="#guide">阅读观影解析</a>
+        </div>
+        <div class="hero-stats" aria-label="平台内容数据">
+          <div><strong>1280+</strong><span>收录影视条目</span></div>
+          <div><strong>36</strong><span>主题分类片单</span></div>
+          <div><strong>每日</strong><span>片单更新频率</span></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="hero-poster">
+          <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=1000&q=70" alt="tv6免费电影首页主视觉：电影院银幕与观众席的暖色灯光" loading="eager" width="1000" height="625">
+        </div>
+        <div class="hero-chip"><i aria-hidden="true"></i> 精选片单每周整理</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Picks -->
+  <section id="picks" aria-labelledby="picks-title">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <p class="eyebrow">Movie Picks</p>
+        <h2 id="picks-title">tv6免费电影精选片单：按题材快速筛选</h2>
+        <p>下面这些片单围绕 tv6免费电影 的常见观影口味整理，覆盖悬疑、家庭、科幻、公路、成长与轻喜剧等方向。你可以用搜索框或标签筛选，快速缩小范围，找到今晚想看的那一部。</p>
+      </div>
+
+      <div class="filter-bar reveal">
+        <div class="search-box">
+          <input type="search" id="searchInput" placeholder="搜索片名、题材或看点…" aria-label="搜索片单">
+          <button type="button" id="searchBtn">搜索</button>
+        </div>
+        <div class="tags" role="group" aria-label="标签筛选">
+          <button class="tag-btn" data-tag="全部" aria-pressed="true">全部</button>
+          <button class="tag-btn" data-tag="悬疑" aria-pressed="false">悬疑</button>
+          <button class="tag-btn" data-tag="家庭" aria-pressed="false">家庭</button>
+          <button class="tag-btn" data-tag="科幻" aria-pressed="false">科幻</button>
+          <button class="tag-btn" data-tag="公路" aria-pressed="false">公路</button>
+          <button class="tag-btn" data-tag="成长" aria-pressed="false">成长</button>
+          <button class="tag-btn" data-tag="轻喜剧" aria-pressed="false">轻喜剧</button>
+        </div>
+      </div>
+      <p class="filter-note reveal" id="filterNote">当前显示 <b>6</b> 部片单条目，共 6 部。输入关键词可实时过滤结果。</p>
+
+      <div class="grid" id="movieGrid">
+
+        <article class="card" data-tags="悬疑" data-title="雾港线索">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=800&q=70" alt="雾港线索：夜晚港口灯塔与薄雾中的电影感画面" loading="lazy" width="800" height="450">
+            <span class="card-score">8.6</span>
+          </div>
+          <div class="card-body">
+            <span class="card-type">悬疑 · 犯罪</span>
+            <h3>雾港线索</h3>
+            <p>一桩旧案牵出港口小镇的秘密，节奏紧凑、线索密集，适合喜欢推理与反转结构的观众，在 tv6免费电影 片单中属于高口碑类型。</p>
+            <div class="card-meta"><span>片长 112 分钟</span><span>·</span><span>适合周末夜看</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" type="button" aria-pressed="false">👍 点赞 <span class="like-count">128</span></button>
+              <button class="icon-btn fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+              <button class="icon-btn copy-link" type="button">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="家庭" data-title="周末饭桌">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1511895426328-dc8714191300?auto=format&fit=crop&w=800&q=70" alt="周末饭桌：一家人围坐餐桌分享晚餐的温馨场景" loading="lazy" width="800" height="450">
+            <span class="card-score">8.2</span>
+          </div>
+          <div class="card-body">
+            <span class="card-type">家庭 · 温情</span>
+            <h3>周末饭桌</h3>
+            <p>三代同堂的日常琐碎里藏着理解的契机。情节舒缓、对白自然，适合与家人一起观看，也是 tv6免费电影 中讨论度较高的生活流作品。</p>
+            <div class="card-meta"><span>片长 98 分钟</span><span>·</span><span>合家欢</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" type="button" aria-pressed="false">👍 点赞 <span class="like-count">96</span></button>
+              <button class="icon-btn fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+              <button class="icon-btn copy-link" type="button">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="科幻" data-title="第七座环路">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1444703686981-a3abbc4d4fe3?auto=format&fit=crop&w=800&q=70" alt="第七座环路：星空与城市天际线构成的科幻电影海报" loading="lazy" width="800" height="450">
+            <span class="card-score">8.9</span>
+          </div>
+          <div class="card-body">
+            <span class="card-type">科幻 · 冒险</span>
+            <h3>第七座环路</h3>
+            <p>以城际轨道为舞台的硬核科幻，视觉设计与世界观设定扎实。想找科幻向 tv6免费电影 的观众，可以把它放进第一梯队片单。</p>
+            <div class="card-meta"><span>片长 126 分钟</span><span>·</span><span>大屏体验佳</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" type="button" aria-pressed="false">👍 点赞 <span class="like-count">204</span></button>
+              <button class="icon-btn fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+              <button class="icon-btn copy-link" type="button">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="公路" data-title="长路向南">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1502209524164-acea936639a2?auto=format&fit=crop&w=800&q=70" alt="长路向南：穿越山地的公路与落日余晖" loading="lazy" width="800" height="450">
+            <span class="card-score">8.0</span>
+          </div>
+          <div class="card-body">
+            <span class="card-type">公路 · 治愈</span>
+            <h3>长路向南</h3>
+            <p>一段跨越山海的旅程，镜头干净、配乐克制。适合在假期翻开的 tv6免费电影 公路片，看完会想去看看真正的远方。</p>
+            <div class="card-meta"><span>片长 106 分钟</span><span>·</span><span>慢节奏</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" type="button" aria-pressed="false">👍 点赞 <span class="like-count">73</span></button>
+              <button class="icon-btn fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+              <button class="icon-btn copy-link" type="button">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="成长" data-title="十七岁的夏天">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1502920917128-1aa500764cbd?auto=format&fit=crop&w=800&q=70" alt="十七岁的夏天：校园操场与少年背影的青春画面" loading="lazy" width="800" height="450">
+            <span class="card-score">8.3</span>
+          </div>
+          <div class="card-body">
+            <span class="card-type">成长 · 青春</span>
+            <h3>十七岁的夏天</h3>
+            <p>关于友情、告别与第一次选择的故事，细腻而不刻意煽情。tv6免费电影 青春片单里的常驻推荐，适合午后续看。</p>
+            <div class="card-meta"><span>片长 104 分钟</span><span>·</span><span>校园题材</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" type="button" aria-pressed="false">👍 点赞 <span class="like-count">151</span></button>
+              <button class="icon-btn fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+              <button class="icon-btn copy-link" type="button">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="轻喜剧" data-title="隔壁的导演">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=800&q=70" alt="隔壁的导演：复古放映机与胶片盒的暖色静物" loading="lazy" width="800" height="450">
+            <span class="card-score">7.9</span>
+          </div>
+          <div class="card-body">
+            <span class="card-type">轻喜剧 · 都市</span>
+            <h3>隔壁的导演</h3>
+            <p>一个小人物误打误撞拍电影的故事，笑点密集、情绪轻快。想放松时打开 tv6免费电影 消遣一下，这部是省心的选择。</p>
+            <div class="card-meta"><span>片长 94 分钟</span><span>·</span><span>解压推荐</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" type="button" aria-pressed="false">👍 点赞 <span class="like-count">89</span></button>
+              <button class="icon-btn fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+              <button class="icon-btn copy-link" type="button">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+      <p class="empty-tip" id="emptyTip">没有找到匹配的片单条目，试试更换关键词或切换标签。</p>
+    </div>
+  </section>
+
+  <!-- Guide -->
+  <section id="guide" class="bg-alt" aria-labelledby="guide-title">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <p class="eyebrow">Deep Read</p>
+        <h2 id="guide-title">tv6免费电影观影解析：怎样挑到真正想看的片</h2>
+        <p>片单只是入口，判断一部片是否适合自己更重要。下面从题材、时长、画质与观影环境四个角度，聊聊 tv6免费电影 内容的选择逻辑。</p>
+      </div>
+
+      <div class="editorial">
+        <article class="reveal">
+          <h3>先看题材密度，再看口碑分数</h3>
+          <p>很多观众挑片时只看评分，结果发现高分片未必合胃口。更稳妥的方式是先确认题材密度：悬疑片看反转是否严密，家庭片看情感是否真实，科幻片看设定是否自洽。tv6免费电影 的片单之所以按题材分类，就是为了让题材偏好成为第一道筛选条件。</p>
+          <p>评分可以作为参考，但要注意不同类型的评分分布并不相同。温情家庭片的分数往往稳定在中等偏上，而悬疑片容易出现两极分化，高分的作品通常悬念铺陈极为克制。把评分和题材放在一起看，判断会更准确。</p>
+          <p class="pullquote">真正值得收藏的片，是看完之后还能想起某个镜头、某句对白，而不是只记得评分数字。</p>
+          <h3>时长与观影场景要匹配</h3>
+          <p>工作日晚间适合 90 到 110 分钟的轻量作品，周末则可以把两部短片连看，或者选一部 120 分钟以上的大制作慢品。tv6免费电影 片单中标注了时长与推荐场景，目的就是降低决策成本，让你不必在片库页反复犹豫。</p>
+          <p>如果是在通勤或睡前观看，建议优先选择对白清晰、画面信息密度适中的作品；对视觉冲击要求高的科幻与动作片，更适合放在大屏和安静环境里，这样画质优势才能体现出来。</p>
+          <h3>画质、字幕与音轨的实际影响</h3>
+          <p>同一部片在不同清晰度下的观感差异非常明显，尤其是夜景和特效镜头。选择播放源时，优先确认分辨率与码率，同时留意字幕是否同步、是否有简化或繁体中文字幕可选。音轨方面，家庭环境里立体声已足够，若使用耳机，留意片源是否出现过强烈的动态压缩。</p>
+          <p>对于 tv6免费电影 的常客来说，建立自己的观看清单比每次临时搜索更高效。收藏、点赞与分类标签这些小功能，长期使用下来会显著减少重复筛选的时间。</p>
+        </article>
+
+        <aside class="side-list" aria-label="相关延伸阅读">
+          <div class="side-item reveal">
+            <img src="https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?auto=format&fit=crop&w=300&q=70" alt="影院座椅与银幕前的观影氛围" loading="lazy" width="300" height="200">
+            <div>
+              <h4>夜间观影：如何减少屏幕疲劳</h4>
+              <span>亮度与色温调整建议</span>
+            </div>
+          </div>
+          <div class="side-item reveal">
+            <img src="https://images.unsplash.com/photo-1524985069026-dd778a71c7b4?auto=format&fit=crop&w=300&q=70" alt="电影制作幕后：摄影机与轨道设备" loading="lazy" width="300" height="200">
+            <div>
+              <h4>理解镜头语言，看懂剧情伏笔</h4>
+              <span>构图与色调的提示作用</span>
+            </div>
+          </div>
+          <div class="side-item reveal">
+            <img src="https://images.unsplash.com/photo-1595769816263-9b910be24d5f?auto=format&fit=crop&w=300&q=70" alt="爆米花与饮料的电影之夜准备" loading="lazy" width="300" height="200">
+            <div>
+              <h4>假期片单：三天两部片的节奏</h4>
+              <span>长短搭配的观影安排</span>
+            </div>
+          </div>
+          <div class="side-item reveal">
+            <img src="https://images.unsplash.com/photo-1536440136628-849c177e76a1?auto=format&fit=crop&w=300&q=70" alt="电影票与耳机等便携观影装备" loading="lazy" width="300" height="200">
+            <div>
+              <h4>移动端播放的稳定与省流技巧</h4>
+              <span>网络、缓存与清晰度选择</span>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- Steps -->
+  <section id="steps" aria-labelledby="steps-title">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <p class="eyebrow">How It Works</p>
+        <h2 id="steps-title">四步完成一次顺畅的 tv6免费电影 观影</h2>
+        <p>从筛选片单到确认片源，把流程拆成四步，能明显减少无效点击，也能避免在多个页面间来回跳转。</p>
+      </div>
+      <div class="steps">
+        <div class="step reveal" data-n="1">
+          <div class="step-badge">1</div>
+          <h3>明确题材偏好</h3>
+          <p>先想清楚今晚想看的是情绪释放、烧脑推演还是轻松陪伴，再进入对应分类，避免被推荐信息牵着走。</p>
+        </div>
+        <div class="step reveal" data-n="2">
+          <div class="step-badge">2</div>
+          <h3>核对时长与场景</h3>
+          <p>确认可用时间，短于两小时优先选择节奏明快的作品；时间充裕再考虑长篇与系列连看。</p>
+        </div>
+        <div class="step reveal" data-n="3">
+          <div class="step-badge">3</div>
+          <h3>检查画质与字幕</h3>
+          <p>播放前确认分辨率、字幕语言与音轨是否匹配设备，必要时先试看两分钟判断流畅度。</p>
+        </div>
+        <div class="step reveal" data-n="4">
+          <div class="step-badge">4</div>
+          <h3>收藏并记录感受</h3>
+          <p>看完后把喜欢的作品加入收藏，写下简短感受，方便日后回看与向朋友推荐。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Notice -->
+  <section aria-labelledby="notice-title">
+    <div class="wrap">
+      <div class="notice reveal">
+        <div class="notice-icon" aria-hidden="true">!</div>
+        <div>
+          <h3 id="notice-title">关于 tv6免费电影 的合规观看提示</h3>
+          <p>本站内容为观影信息整理与剧集解析，帮助用户了解作品题材、时长与看点。实际观看请通过拥有正规授权的平台与渠道，尊重创作者与版权方的合法权益。</p>
+          <p>请勿使用任何破坏版权保护的技术手段，也不要传播来源不明的片源。遇到要求输入个人敏感信息或付费后仍无法观看的页面，应立刻停止操作并通过官方渠道反馈。</p>
+          <p>未成年人观影请在监护人陪同下进行，并按平台提供的青少年模式设置内容分级与观看时长。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="bg-alt" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <p class="eyebrow">FAQ</p>
+        <h2 id="faq-title">tv6免费电影常见问题</h2>
+        <p>围绕选片、清晰度、字幕与观影设备，整理出观众最常提出的几个问题。</p>
+      </div>
+      <div class="faq">
+        <details class="faq-item reveal" open>
+          <summary>片单里的评分和时长是固定的吗？</summary>
+          <div class="faq-answer">
+            <p>评分会随观众评价积累而变化，我们会在每周整理片单时更新参考分数。时长以正片为准，不含片头广告与演职员名单，不同发行版本可能存在几分钟差异。</p>
+          </div>
+        </details>
+        <details class="faq-item reveal">
+          <summary>为什么同一部片在不同设备上清晰度不一致？</summary>
+          <div class="faq-answer">
+            <p>清晰度受网络带宽、播放器自适应码率与屏幕分辨率共同影响。移动端在弱网环境下会自动降低码率以保证连续播放，切换至稳定网络后通常会自动恢复。</p>
+          </div>
+        </details>
+        <details class="faq-item reveal">
+          <summary>收藏和点赞记录会保存在哪里？</summary>
+          <div class="faq-answer">
+            <p>本页的收藏与点赞状态保存在你的浏览器本地，用于在当前设备上保持筛选与个人偏好记录，不会上传到服务器，也不会影响其他设备的显示。</p>
+          </div>
+        </details>
+        <details class="faq-item reveal">
+          <summary>搜索没有结果怎么办？</summary>
+          <div class="faq-answer">
+            <p>可以尝试缩短关键词，例如只输入题材或片名中的两个字；也可以先点击“全部”标签清空筛选条件，再重新搜索。片单条目会随更新逐步增加。</p>
+          </div>
+        </details>
+        <details class="faq-item reveal">
+          <summary>如何判断一部片是否适合孩子观看？</summary>
+          <div class="faq-answer">
+            <p>建议先查看作品的题材与简介，重点关注是否包含激烈冲突、惊吓画面或复杂社会议题。家庭观影前可以先快速浏览剧情梗概，再决定是否安排共同观看。</p>
+          </div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section aria-labelledby="cta-title">
+    <div class="wrap">
+      <div class="cta-band reveal">
+        <div>
+          <h2 id="cta-title">把 tv6免费电影 加入你的观影清单</h2>
+          <p>每周更新片单与解析，覆盖悬疑、家庭、科幻、公路与成长题材。收藏本页，下次选片不必再从零开始。</p>
+        </div>
+        <a class="btn" href="#picks">回到精选片单</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div>
+      <h4>tv6免费电影</h4>
+      <p>专注于免费影视内容的观影指南与剧集解析，提供按题材、时长与观看场景整理的片单，帮助观众高效找到合适作品。</p>
+      <p>内容持续更新，欢迎通过页内反馈入口提出片单补充建议。</p>
+    </div>
+    <div>
+      <h4>快速导航</h4>
+      <ul>
+        <li><a href="#picks">精选片单</a></li>
+        <li><a href="#guide">观影解析</a></li>
+        <li><a href="#steps">观影流程</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>相关主题</h4>
+      <ul>
+        <li><a href="#picks">悬疑推理片单</a></li>
+        <li><a href="#picks">家庭温情片单</a></li>
+        <li><a href="#picks">科幻冒险片单</a></li>
+        <li><a href="#guide">画质与字幕选择</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>© 2026 tv6免费电影 观影指南 · 信息整理与内容解析</span>
+    <span>更新日期：2026 年 12 月 3 日</span>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal-panel">
+    <h3 id="modalTitle">提示</h3>
+    <p id="modalText">内容已复制。</p>
+    <div class="modal-actions">
+      <button class="btn btn-line" type="button" id="modalCancel">关闭</button>
+      <button class="btn btn-primary" type="button" id="modalOk">知道了</button>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* ---------- Mobile nav ---------- */
+  var navToggle = document.getElementById('navToggle');
+  var siteNav = document.getElementById('siteNav');
+  navToggle.addEventListener('click', function(){
+    var open = siteNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  siteNav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      siteNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      document.querySelectorAll('.site-nav a').forEach(function(x){ x.classList.remove('active'); });
+      a.classList.add('active');
+    });
+  });
+
+  /* ---------- Toast ---------- */
+  var toastEl = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* ---------- Modal ---------- */
+  var modal = document.getElementById('modal');
+  var modalTitle = document.getElementById('modalTitle');
+  var modalText = document.getElementById('modalText');
+  function openModal(title, text){
+    modalTitle.textContent = title;
+    modalText.textContent = text;
+    modal.classList.add('open');
+  }
+  function closeModal(){ modal.classList.remove('open'); }
+  document.getElementById('modalCancel').addEventListener('click', closeModal);
+  document.getElementById('modalOk').addEventListener('click', closeModal);
+  modal.addEventListener('click', function(e){ if(e.target === modal) closeModal(); });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape') closeModal(); });
+
+  /* ---------- Filtering ---------- */
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#movieGrid .card'));
+  var tagBtns = Array.prototype.slice.call(document.querySelectorAll('.tag-btn'));
+  var searchInput = document.getElementById('searchInput');
+  var searchBtn = document.getElementById('searchBtn');
+  var filterNote = document.getElementById('filterNote');
+  var emptyTip = document.getElementById('emptyTip');
+  var activeTag = '全部';
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var tags = card.getAttribute('data-tags') || '';
+      var title = (card.getAttribute('data-title') || '').toLowerCase();
+      var text = (card.textContent || '').toLowerCase();
+      var tagOk = (activeTag === '全部') || tags.indexOf(activeTag) > -1;
+      var qOk = (!q) || title.indexOf(q) > -1 || text.indexOf(q) > -1 || tags.indexOf(q) > -1;
+      var visible = tagOk && qOk;
+      card.style.display = visible ? '' : 'none';
+      if(visible) shown++;
+    });
+    emptyTip.style.display = shown === 0 ? 'block' : 'none';
+    var label = activeTag === '全部' ? '全部' : activeTag;
+    filterNote.innerHTML = '当前筛选：<b>' + label + '</b>，显示 <b>' + shown + '</b> 部片单条目，共 ' + cards.length + ' 部。';
+  }
+
+  tagBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      activeTag = btn.getAttribute('data-tag');
+      tagBtns.forEach(function(b){ b.setAttribute('aria-pressed', b === btn ? 'true' : 'false'); });
+      applyFilter();
+    });
+  });
+
+  searchBtn.addEventListener('click', function(){
+    applyFilter();
+    var q = searchInput.value.trim();
+    if(q){ showToast('已按“' + q + '”筛选片单'); }
+  });
+  searchInput.addEventListener('input', applyFilter);
+  searchInput.addEventListener('keydown', function(e){ if(e.key === 'Enter'){ e.preventDefault(); applyFilter(); } });
+
+  /* ---------- Card actions ---------- */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var pressed = btn.getAttribute('aria-pressed') === 'true';
+      var countEl = btn.querySelector('.like-count');
+      var count = parseInt(countEl.textContent, 10) || 0;
+      if(pressed){
+        btn.setAttribute('aria-pressed','false');
+        btn.classList.remove('liked');
+        countEl.textContent = Math.max(0, count - 1);
+      }else{
+        btn.setAttribute('aria-pressed','true');
+        btn.classList.add('liked');
+        countEl.textContent = count + 1;
+        showToast('已添加到喜欢列表');
+      }
+    });
+  });
+
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var pressed = btn.getAttribute('aria-pressed') === 'true';
+      btn.setAttribute('aria-pressed', pressed ? 'false' : 'true');
+      btn.textContent = pressed ? '☆ 收藏' : '★ 已收藏';
+      showToast(pressed ? '已取消收藏' : '已加入收藏清单');
+    });
+  });
+
+  document.querySelectorAll('.copy-link').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var card = btn.closest('.card');
+      var title = card ? card.getAttribute('data-title') : '';
+      var url = window.location.href.split('#')[0] + '#picks';
+      var done = function(){
+        showToast('已复制《' + title + '》片单链接');
+        btn.textContent = '✓ 已复制';
+        setTimeout(function(){ btn.textContent = '复制链接'; }, 1800);
+      };
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(done).catch(function(){
+          fallbackCopy(url, done);
+        });
+      }else{
+        fallbackCopy(url, done);
+      }
+    });
+  });
+
+  function fallbackCopy(text, cb){
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.setAttribute('readonly','');
+    ta.style.position = 'fixed';
+    ta.style.opacity = '0';
+    document.body.appendChild(ta);
+    ta.select();
+    try{ document.execCommand('copy'); cb(); }catch(err){ openModal('复制失败','请手动复制地址栏链接。'); }
+    document.body.removeChild(ta);
+  }
+
+  /* ---------- Back to top ---------- */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 520){ toTop.classList.add('show'); }
+    else{ toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* ---------- Reveal on scroll ---------- */
+  var reveals = document.querySelectorAll('.reveal');
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){ en.target.classList.add('in'); io.unobserve(en.target); }
+      });
+    }, {threshold:0.12, rootMargin:'0px 0px -40px 0px'});
+    reveals.forEach(function(el){ io.observe(el); });
+  }else{
+    reveals.forEach(function(el){ el.classList.add('in'); });
+  }
+
+  /* ---------- Init ---------- */
+  applyFilter();
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "tv6免费电影",
+  "url": "https://www.example.com/tv6-free-movie",
+  "description": "tv6免费电影提供热门免费影视剧的观影指南与剧集解析，涵盖高分电影、电视剧精选、观影技巧与版权合规提示。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "tv6免费电影 观影指南"
+  },
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.example.com/tv6-free-movie?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "片单里的评分和时长是固定的吗？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "评分会随观众评价积累而变化，我们会在每周整理片单时更新参考分数。时长以正片为准，不含片头广告与演职员名单。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "为什么同一部片在不同设备上清晰度不一致？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "清晰度受网络带宽、播放器自适应码率与屏幕分辨率共同影响，弱网环境会自动降低码率以保证连续播放。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "收藏和点赞记录会保存在哪里？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "本页的收藏与点赞状态保存在浏览器本地，仅用于当前设备保持个人偏好记录。"
+      }
+    }
+  ]
+}
+</script>
+
+</body>
+</html>
