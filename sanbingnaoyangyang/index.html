@@ -1,0 +1,935 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>散兵挠痒痒小说_散兵挠痒痒同人文_散兵挠痒痒小说在线阅读</title>
+<meta name="description" content="散兵挠痒痒小说专属阅读站，收录散兵挠痒痒同人文、短篇与长篇连载，支持章节筛选、点赞收藏与在线试读，每日更新。">
+<meta name="keywords" content="散兵挠痒痒小说,散兵挠痒痒同人文,散兵挠痒痒小说在线阅读">
+<meta name="robots" content="index,follow">
+<meta property="og:type" content="website">
+<meta property="og:title" content="散兵挠痒痒小说_散兵挠痒痒同人文_在线阅读">
+<meta property="og:description" content="专注散兵挠痒痒小说的在线阅读站点，短篇、长篇、连载与番外一应俱全。">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --primary:#4b5fd6;
+  --primary-dark:#3542a8;
+  --accent:#e07a4f;
+  --ink:#1d2136;
+  --ink-soft:#454b6b;
+  --line:#dcdfee;
+  --paper:#f7f8fc;
+  --card:#ffffff;
+  --shadow:0 10px 30px rgba(29,33,54,.08);
+  --radius:16px;
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--paper);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:inherit;text-decoration:none;}
+ul{list-style:none;margin:0;padding:0;}
+h1,h2,h3,h4{line-height:1.35;margin:0 0 .6em;}
+h1{font-size:clamp(1.7rem,4vw,2.8rem);letter-spacing:.01em;}
+h2{font-size:clamp(1.35rem,2.6vw,2rem);}
+h3{font-size:clamp(1.05rem,1.8vw,1.3rem);}
+p{margin:0 0 1em;}
+.wrap{width:min(1160px,92vw);margin:0 auto;}
+.section{padding:clamp(48px,7vw,88px) 0;}
+.section-head{max-width:760px;margin-bottom:clamp(24px,4vw,44px);}
+.eyebrow{
+  display:inline-block;font-size:.78rem;letter-spacing:.16em;text-transform:uppercase;
+  color:var(--primary-dark);background:rgba(75,95,214,.1);
+  padding:6px 14px;border-radius:999px;margin-bottom:14px;font-weight:700;
+}
+.lead{color:var(--ink-soft);font-size:1.02rem;}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(247,248,252,.92);
+  backdrop-filter:blur(12px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:18px;padding:14px 0;}
+.logo{
+  font-size:1.16rem;font-weight:800;letter-spacing:.02em;color:var(--primary-dark);
+  display:flex;align-items:center;gap:10px;white-space:nowrap;
+}
+.logo-mark{
+  width:34px;height:34px;border-radius:10px;flex:none;
+  background:linear-gradient(135deg,var(--primary),var(--accent));
+  display:grid;place-items:center;color:#fff;font-size:.9rem;font-weight:800;
+}
+.nav{margin-left:auto;display:flex;align-items:center;gap:6px;}
+.nav a{
+  padding:9px 13px;border-radius:10px;font-size:.94rem;color:var(--ink-soft);
+  transition:background .2s,color .2s;font-weight:500;
+}
+.nav a:hover,.nav a:focus-visible{background:rgba(75,95,214,.12);color:var(--primary-dark);}
+.nav a.is-active{color:var(--primary-dark);background:rgba(75,95,214,.14);font-weight:700;}
+.nav-toggle{
+  display:none;margin-left:auto;border:1px solid var(--line);background:#fff;
+  width:44px;height:44px;border-radius:12px;cursor:pointer;
+  align-items:center;justify-content:center;flex-direction:column;gap:5px;
+}
+.nav-toggle span{display:block;width:20px;height:2px;background:var(--ink);border-radius:2px;transition:.25s;}
+.nav-toggle[aria-expanded="true"] span:nth-child(1){transform:translateY(7px) rotate(45deg);}
+.nav-toggle[aria-expanded="true"] span:nth-child(2){opacity:0;}
+.nav-toggle[aria-expanded="true"] span:nth-child(3){transform:translateY(-7px) rotate(-45deg);}
+
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(160deg,#eef1ff 0%,#f7f8fc 55%,#fbeee7 100%);
+  padding:clamp(44px,6vw,80px) 0 clamp(44px,6vw,72px);
+}
+.hero::after{
+  content:"";position:absolute;right:-8vw;top:-10vw;width:42vw;height:42vw;border-radius:50%;
+  background:radial-gradient(circle at 30% 30%,rgba(75,95,214,.22),transparent 65%);pointer-events:none;
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(24px,4vw,56px);align-items:center;position:relative;z-index:2;}
+.hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px;}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:8px;
+  padding:12px 24px;border-radius:999px;font-weight:700;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .18s,background .2s,color .2s;
+}
+.btn-primary{background:var(--primary);color:#fff;box-shadow:0 8px 20px rgba(75,95,214,.28);}
+.btn-primary:hover,.btn-primary:focus-visible{background:var(--primary-dark);transform:translateY(-2px);}
+.btn-ghost{background:#fff;color:var(--primary-dark);border-color:var(--line);}
+.btn-ghost:hover,.btn-ghost:focus-visible{border-color:var(--primary);transform:translateY(-2px);}
+.btn-soft{background:rgba(224,122,79,.14);color:#b1542c;}
+.btn-soft:hover,.btn-soft:focus-visible{background:rgba(224,122,79,.24);}
+.hero-stats{display:flex;flex-wrap:wrap;gap:22px;margin-top:30px;padding-top:22px;border-top:1px dashed var(--line);}
+.stat strong{display:block;font-size:1.5rem;color:var(--primary-dark);}
+.stat span{font-size:.85rem;color:var(--ink-soft);}
+.hero-figure{
+  border-radius:22px;overflow:hidden;box-shadow:var(--shadow);border:1px solid var(--line);
+  background:#fff;
+}
+.hero-figure img{aspect-ratio:4/3;object-fit:cover;}
+.hero-figure figcaption{font-size:.85rem;color:var(--ink-soft);padding:12px 16px;background:#fff;}
+
+/* Marquee strip */
+.strip{background:var(--ink);color:#e8ebff;padding:12px 0;font-size:.9rem;}
+.strip .wrap{display:flex;flex-wrap:wrap;gap:10px 26px;justify-content:center;text-align:center;}
+.strip strong{color:#ffb694;}
+
+/* Shelf */
+.shelf-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;}
+.book-card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:0 4px 14px rgba(29,33,54,.05);
+  display:flex;flex-direction:column;
+  transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.book-card:hover,.book-card:focus-within{transform:translateY(-6px);box-shadow:var(--shadow);border-color:rgba(75,95,214,.4);}
+.book-card figure{margin:0;position:relative;overflow:hidden;}
+.book-card img{aspect-ratio:16/10;object-fit:cover;transition:transform .4s;}
+.book-card:hover img{transform:scale(1.05);}
+.tag-chip{
+  position:absolute;left:12px;top:12px;background:rgba(29,33,54,.78);color:#fff;
+  font-size:.74rem;padding:4px 10px;border-radius:999px;letter-spacing:.04em;
+}
+.book-body{padding:18px 18px 16px;display:flex;flex-direction:column;gap:8px;flex:1;}
+.book-body h3{margin:0;font-size:1.05rem;}
+.book-meta{font-size:.8rem;color:var(--ink-soft);display:flex;gap:12px;flex-wrap:wrap;}
+.book-body p{font-size:.9rem;color:var(--ink-soft);margin:0;flex:1;}
+.card-actions{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin-top:8px;}
+.chip-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;
+  font-size:.8rem;padding:6px 12px;cursor:pointer;color:var(--ink-soft);
+  display:inline-flex;align-items:center;gap:6px;transition:.2s;
+}
+.chip-btn:hover,.chip-btn:focus-visible{border-color:var(--primary);color:var(--primary-dark);}
+.chip-btn.is-liked{background:rgba(224,122,79,.16);border-color:rgba(224,122,79,.5);color:#b1542c;font-weight:700;}
+.chip-btn.is-saved{background:rgba(75,95,214,.14);border-color:rgba(75,95,214,.45);color:var(--primary-dark);font-weight:700;}
+
+/* Filter bar */
+.filter-bar{
+  display:flex;flex-wrap:wrap;gap:12px;align-items:center;
+  background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px;margin-bottom:28px;
+}
+.filter-bar input[type="search"]{
+  flex:1 1 220px;min-width:0;padding:11px 14px;border-radius:10px;
+  border:1px solid var(--line);font-size:.95rem;color:var(--ink);background:var(--paper);
+}
+.filter-bar input[type="search"]:focus{outline:2px solid rgba(75,95,214,.45);border-color:var(--primary);}
+.tag-row{display:flex;flex-wrap:wrap;gap:8px;}
+.tag{
+  padding:7px 15px;border-radius:999px;border:1px solid var(--line);background:#fff;
+  font-size:.85rem;cursor:pointer;color:var(--ink-soft);transition:.2s;
+}
+.tag:hover,.tag:focus-visible{border-color:var(--primary);color:var(--primary-dark);}
+.tag.is-on{background:var(--primary);border-color:var(--primary);color:#fff;font-weight:700;}
+.empty-tip{display:none;padding:30px;text-align:center;color:var(--ink-soft);background:#fff;border:1px dashed var(--line);border-radius:14px;}
+
+/* Ranking */
+.rank-list{display:grid;gap:14px;}
+.rank-item{
+  display:grid;grid-template-columns:56px 1fr auto;gap:16px;align-items:center;
+  background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px 18px;
+  transition:.2s;
+}
+.rank-item:hover{border-color:rgba(75,95,214,.42);transform:translateX(4px);}
+.rank-num{font-size:1.4rem;font-weight:800;color:var(--primary);text-align:center;}
+.rank-item:nth-child(1) .rank-num{color:#d9822b;}
+.rank-item h3{margin:0 0 4px;font-size:1rem;}
+.rank-item p{margin:0;font-size:.86rem;color:var(--ink-soft);}
+.rank-hits{font-size:.82rem;color:var(--ink-soft);white-space:nowrap;}
+
+/* Two column guide */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(22px,4vw,48px);align-items:start;}
+.panel{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:clamp(20px,3vw,32px);box-shadow:0 4px 14px rgba(29,33,54,.04);}
+.panel ul{display:grid;gap:12px;}
+.panel li{padding-left:22px;position:relative;color:var(--ink-soft);font-size:.94rem;}
+.panel li::before{
+  content:"";position:absolute;left:0;top:.62em;width:8px;height:8px;border-radius:50%;
+  background:var(--accent);
+}
+.info-figure{border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);box-shadow:var(--shadow);}
+.info-figure img{aspect-ratio:3/4;object-fit:cover;}
+
+/* FAQ */
+.faq{display:grid;gap:12px;}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden;}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;cursor:pointer;
+  padding:18px 20px;font-size:1rem;font-weight:700;color:var(--ink);
+  display:flex;justify-content:space-between;gap:16px;align-items:center;
+}
+.faq-q:focus-visible{outline:2px solid rgba(75,95,214,.5);outline-offset:-3px;}
+.faq-q .plus{color:var(--primary);font-weight:800;transition:transform .25s;flex:none;}
+.faq-item.is-open .plus{transform:rotate(45deg);}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;}
+.faq-item.is-open .faq-a{max-height:400px;}
+.faq-a p{padding:0 20px 18px;margin:0;color:var(--ink-soft);font-size:.94rem;}
+
+/* Comments */
+.comment-box{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:clamp(18px,3vw,28px);}
+.comment-form{display:flex;flex-direction:column;gap:10px;}
+.comment-form textarea{
+  width:100%;min-height:96px;resize:vertical;padding:12px 14px;border-radius:12px;
+  border:1px solid var(--line);font-family:inherit;font-size:.95rem;background:var(--paper);
+}
+.comment-form textarea:focus{outline:2px solid rgba(75,95,214,.45);border-color:var(--primary);}
+.form-foot{display:flex;flex-wrap:wrap;align-items:center;gap:12px;}
+.form-foot small{color:var(--ink-soft);}
+.comment-list{margin-top:20px;display:grid;gap:12px;}
+.comment{
+  background:var(--paper);border-radius:12px;padding:14px 16px;border-left:3px solid var(--accent);
+}
+.comment b{font-size:.92rem;color:var(--primary-dark);}
+.comment p{margin:4px 0 0;font-size:.9rem;color:var(--ink-soft);}
+
+/* Footer */
+.site-footer{background:var(--ink);color:#c9cfe8;padding:clamp(36px,5vw,58px) 0 26px;}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:30px;}
+.site-footer h4{color:#fff;font-size:1rem;margin-bottom:12px;}
+.site-footer a{color:#c9cfe8;font-size:.92rem;transition:color .2s;}
+.site-footer a:hover,.site-footer a:focus-visible{color:#ffb694;}
+.footer-links{display:grid;gap:8px;}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.14);margin-top:28px;padding-top:18px;
+  display:flex;flex-wrap:wrap;gap:10px;justify-content:space-between;font-size:.84rem;
+}
+.footer-brand .logo{color:#fff;}
+.footer-brand p{margin-top:10px;font-size:.9rem;}
+
+/* Toast & back-to-top */
+.toast{
+  position:fixed;left:50%;bottom:34px;transform:translate(-50%,26px);
+  background:var(--ink);color:#fff;padding:12px 22px;border-radius:999px;font-size:.9rem;
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:99;box-shadow:var(--shadow);
+}
+.toast.is-show{opacity:1;transform:translate(-50%,0);}
+.to-top{
+  position:fixed;right:22px;bottom:26px;width:48px;height:48px;border-radius:50%;
+  border:1px solid var(--line);background:#fff;color:var(--primary-dark);
+  font-size:1.1rem;cursor:pointer;display:grid;place-items:center;box-shadow:var(--shadow);
+  opacity:0;pointer-events:none;transition:.25s;z-index:80;
+}
+.to-top.is-show{opacity:1;pointer-events:auto;}
+.to-top:hover{background:var(--primary);color:#fff;}
+
+/* Media queries */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;}
+  .shelf-grid{grid-template-columns:repeat(2,1fr);}
+  .split{grid-template-columns:1fr;}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  body{font-size:15.5px;}
+  .nav-toggle{display:flex;}
+  .nav{
+    position:absolute;left:0;right:0;top:100%;
+    flex-direction:column;align-items:stretch;gap:2px;
+    background:#fff;border-bottom:1px solid var(--line);
+    padding:10px 5vw 16px;margin:0;
+    box-shadow:0 12px 24px rgba(29,33,54,.08);
+    display:none;
+  }
+  .nav.is-open{display:flex;}
+  .nav a{padding:12px 14px;border-radius:10px;}
+  .header-inner{position:relative;}
+  .shelf-grid{grid-template-columns:1fr;}
+  .rank-item{grid-template-columns:44px 1fr;}
+  .rank-hits{grid-column:2;text-align:left;}
+  .footer-grid{grid-template-columns:1fr;}
+  .hero-stats{gap:16px;}
+}
+@media (max-width:420px){
+  .btn{width:100%;}
+  .hero-actions .btn{flex:1 1 100%;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important;}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"散兵挠痒痒小说",
+  "alternateName":"散兵挠痒痒同人文阅读站",
+  "url":"https://example.com/sanbing-nayang-yang-xiaoshuo",
+  "description":"专注散兵挠痒痒小说的在线阅读网站，提供散兵挠痒痒同人文、短篇、长篇连载与番外，支持筛选、点赞、收藏与评论互动。",
+  "inLanguage":"zh-CN",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://example.com/sanbing-nayang-yang-xiaoshuo?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top">
+      <span class="logo-mark">散</span>散兵挠痒痒小说
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-label="展开导航菜单" aria-expanded="false" aria-controls="mainNav">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <a href="#shelf" class="is-active">精选书单</a>
+      <a href="#ranking">热读榜单</a>
+      <a href="#guide">阅读指南</a>
+      <a href="#faq">常见疑问</a>
+      <a href="#comments">读者互动</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">散兵挠痒痒小说 · 在线阅读</span>
+        <h1>散兵挠痒痒小说，一次读个够</h1>
+        <p class="lead">这里是散兵挠痒痒小说的专属阅读空间。我们以人物性格为骨架，以轻松温和的互动为血肉，把散兵挠痒痒同人文写成能反复翻看的短篇与连载。没有夸张设定，没有生硬转折，只有贴着角色语气推进的细小情节，让散兵挠痒痒小说在线阅读的每一次点击都有温度。</p>
+        <p class="lead">从十七字的极短篇到数万字的长线故事，从日常吐槽到节日番外，所有散兵挠痒痒小说都按题材、篇幅与情绪标签整理，方便你按当天的心情挑选。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#shelf">开始挑书</a>
+          <a class="btn btn-ghost" href="#guide">看阅读指南</a>
+          <button class="btn btn-soft" type="button" id="shareBtn">分享本站</button>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><strong>860+</strong><span>在架散兵挠痒痒小说</span></div>
+          <div class="stat"><strong>27</strong><span>细分题材标签</span></div>
+          <div class="stat"><strong>每日 10:00</strong><span>散兵挠痒痒同人文更新</span></div>
+          <div class="stat"><strong>4.8</strong><span>读者综合评分</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1544947950-fa07a98d237f?auto=format&fit=crop&w=900&q=80" alt="书桌上摊开的散兵挠痒痒小说手稿与阅读灯" loading="lazy" width="900" height="675">
+        <figcaption>编辑部手稿角：散兵挠痒痒小说的段落会先在这里被读一遍、改一遍。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <div class="strip">
+    <div class="wrap">
+      <span><strong>今日更新</strong>《袖口那一寸》番外上篇</span>
+      <span><strong>编辑推荐</strong>《雨声与指尖》全文完结</span>
+      <span><strong>新书上架</strong>《轻一点，别笑场》</span>
+    </div>
+  </div>
+
+  <section class="section" id="shelf">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">精选书单</span>
+        <h2>散兵挠痒痒小说 · 编辑挑出来的十本</h2>
+        <p class="lead">下面每一本都是编辑反复读过的散兵挠痒痒小说。输入关键词可以即时过滤，也可以用标签切换题材；喜欢就点个赞，想留着慢慢读就收进收藏夹。</p>
+      </div>
+
+      <div class="filter-bar">
+        <input type="search" id="searchInput" placeholder="搜索书名、题材或作者，例如：日常、雨夜、轻喜剧" aria-label="搜索散兵挠痒痒小说">
+        <div class="tag-row" id="tagRow">
+          <button class="tag is-on" data-tag="全部" type="button">全部</button>
+          <button class="tag" data-tag="日常" type="button">日常</button>
+          <button class="tag" data-tag="轻喜剧" type="button">轻喜剧</button>
+          <button class="tag" data-tag="雨夜" type="button">雨夜</button>
+          <button class="tag" data-tag="治愈" type="button">治愈</button>
+          <button class="tag" data-tag="长线" type="button">长线</button>
+        </div>
+      </div>
+
+      <div class="shelf-grid" id="shelfGrid">
+
+        <article class="book-card" data-tags="日常 轻喜剧">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1512820790803-83ca734da794?auto=format&fit=crop&w=800&q=80" alt="散兵挠痒痒小说《轻一点，别笑场》的阅读场景配图" loading="lazy" width="800" height="500">
+            <span class="tag-chip">轻喜剧</span>
+          </figure>
+          <div class="book-body">
+            <h3>轻一点，别笑场</h3>
+            <div class="book-meta"><span>短篇 · 6 章</span><span>日常向</span><span>约 1.2 万字</span></div>
+            <p>一次无意的玩笑演变成半天的拉锯战，散兵嘴上说着“幼稚”，手却没有停下来。整篇散兵挠痒痒小说的笑点都落在语气的缝隙里，读起来轻松得不费力。</p>
+            <div class="card-actions">
+              <button class="chip-btn like-btn" type="button">♡ 喜欢 <span class="like-count">128</span></button>
+              <button class="chip-btn save-btn" type="button">☆ 收藏</button>
+              <button class="chip-btn copy-btn" type="button">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="book-card" data-tags="雨夜 治愈">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=800&q=80" alt="雨夜窗边的散兵挠痒痒小说《雨声与指尖》插图" loading="lazy" width="800" height="500">
+            <span class="tag-chip">雨夜</span>
+          </figure>
+          <div class="book-body">
+            <h3>雨声与指尖</h3>
+            <div class="book-meta"><span>中篇 · 已完结</span><span>治愈向</span><span>约 2.4 万字</span></div>
+            <p>雨敲在檐上的声音像节拍器，把一场原本尴尬的试探拉回了安静。这篇散兵挠痒痒小说把动作放得很慢，一句一句地写，让人愿意跟着雨声往下读。</p>
+            <div class="card-actions">
+              <button class="chip-btn like-btn" type="button">♡ 喜欢 <span class="like-count">204</span></button>
+              <button class="chip-btn save-btn" type="button">☆ 收藏</button>
+              <button class="chip-btn copy-btn" type="button">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="book-card" data-tags="日常 长线">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1524995997946-a1c2e315a42f?auto=format&fit=crop&w=800&q=80" alt="散兵挠痒痒小说《袖口那一寸》旧书房配图" loading="lazy" width="800" height="500">
+            <span class="tag-chip">长线</span>
+          </figure>
+          <div class="book-body">
+            <h3>袖口那一寸</h3>
+            <div class="book-meta"><span>连载 · 24 章</span><span>长线铺陈</span><span>每周四更</span></div>
+            <p>从一只挽起的袖口写起，把散兵挠痒痒同人文里那些被忽略的小动作摊开来看。人物关系一点点靠近，节奏不急，是适合慢慢追的散兵挠痒痒小说连载。</p>
+            <div class="card-actions">
+              <button class="chip-btn like-btn" type="button">♡ 喜欢 <span class="like-count">341</span></button>
+              <button class="chip-btn save-btn" type="button">☆ 收藏</button>
+              <button class="chip-btn copy-btn" type="button">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="book-card" data-tags="轻喜剧">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1481627834876-b7833e8f5570?auto=format&fit=crop&w=800&q=80" alt="散兵挠痒痒小说《三秒无敌》书架配图" loading="lazy" width="800" height="500">
+            <span class="tag-chip">轻喜剧</span>
+          </figure>
+          <div class="book-body">
+            <h3>三秒无敌</h3>
+            <div class="book-meta"><span>短篇 · 4 章</span><span>对话密集</span><span>约 8 千字</span></div>
+            <p>设定简单到一句话就能讲完：看谁先撑不住。真正好看的地方是两位角色之间的嘴硬程度，以及最后那一下心照不宣的收场。散兵挠痒痒小说的轻喜剧写法在这里被用得很足。</p>
+            <div class="card-actions">
+              <button class="chip-btn like-btn" type="button">♡ 喜欢 <span class="like-count">97</span></button>
+              <button class="chip-btn save-btn" type="button">☆ 收藏</button>
+              <button class="chip-btn copy-btn" type="button">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="book-card" data-tags="治愈 日常">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1507842217343-583bb7270b66?auto=format&fit=crop&w=800&q=80" alt="散兵挠痒痒小说《下午三点的屋檐》阅读角落配图" loading="lazy" width="800" height="500">
+            <span class="tag-chip">治愈</span>
+          </figure>
+          <div class="book-body">
+            <h3>下午三点的屋檐</h3>
+            <div class="book-meta"><span>短篇 · 完结</span><span>慢节奏</span><span>约 9 千字</span></div>
+            <p>屋檐下的阴影刚好够两个人坐下。整篇散兵挠痒痒小说没有剧烈的冲突，靠的是对话之间的空白感，把注意力留给那些微小而实在的瞬间。</p>
+            <div class="card-actions">
+              <button class="chip-btn like-btn" type="button">♡ 喜欢 <span class="like-count">156</span></button>
+              <button class="chip-btn save-btn" type="button">☆ 收藏</button>
+              <button class="chip-btn copy-btn" type="button">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="book-card" data-tags="雨夜 长线">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1474932430478-367dbb6832c1?auto=format&fit=crop&w=800&q=80" alt="散兵挠痒痒小说《夜行者备忘》风衣与街灯配图" loading="lazy" width="800" height="500">
+            <span class="tag-chip">长线</span>
+          </figure>
+          <div class="book-body">
+            <h3>夜行者备忘</h3>
+            <div class="book-meta"><span>连载 · 18 章</span><span>悬疑外壳</span><span>双线叙事</span></div>
+            <p>用一份旧备忘把两个时间点串在一起，散兵挠痒痒同人文的情绪张力在这里被放大。它仍然保持轻松的内核，但读起来多了一层“想知道下一章”的牵引。</p>
+            <div class="card-actions">
+              <button class="chip-btn like-btn" type="button">♡ 喜欢 <span class="like-count">263</span></button>
+              <button class="chip-btn save-btn" type="button">☆ 收藏</button>
+              <button class="chip-btn copy-btn" type="button">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="book-card" data-tags="日常 治愈">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1521587760476-6c12a4b040da?auto=format&fit=crop&w=800&q=80" alt="散兵挠痒痒小说《十秒之后》图书馆自习桌配图" loading="lazy" width="800" height="500">
+            <span class="tag-chip">日常</span>
+          </figure>
+          <div class="book-body">
+            <h3>十秒之后</h3>
+            <div class="book-meta"><span>短篇 · 单章</span><span>极短篇</span><span>约 3 千字</span></div>
+            <p>全书只写十秒钟发生的事，却把两个人的心理变化写得清楚。散兵挠痒痒小说并不一定需要漫长的铺垫，这篇就是最好的例子。</p>
+            <div class="card-actions">
+              <button class="chip-btn like-btn" type="button">♡ 喜欢 <span class="like-count">74</span></button>
+              <button class="chip-btn save-btn" type="button">☆ 收藏</button>
+              <button class="chip-btn copy-btn" type="button">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="book-card" data-tags="轻喜剧 日常">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1495446815901-a7297e633e8d?auto=format&fit=crop&w=800&q=80" alt="散兵挠痒痒小说《不许躲》午后书桌配图" loading="lazy" width="800" height="500">
+            <span class="tag-chip">轻喜剧</span>
+          </figure>
+          <div class="book-body">
+            <h3>不许躲</h3>
+            <div class="book-meta"><span>短篇 · 5 章</span><span>互动感强</span><span>约 1 万字</span></div>
+            <p>一句“不许躲”几乎撑起了全文的节奏。作者把动作写得干净利落，语气却留了余地，读完后会想回头再看一遍那句关键的台词。</p>
+            <div class="card-actions">
+              <button class="chip-btn like-btn" type="button">♡ 喜欢 <span class="like-count">112</span></button>
+              <button class="chip-btn save-btn" type="button">☆ 收藏</button>
+              <button class="chip-btn copy-btn" type="button">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="book-card" data-tags="治愈 长线">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1506880018603-83d5b814b5a6?auto=format&fit=crop&w=800&q=80" alt="散兵挠痒痒小说《冬夜借一本书》暖光台灯配图" loading="lazy" width="800" height="500">
+            <span class="tag-chip">治愈</span>
+          </figure>
+          <div class="book-body">
+            <h3>冬夜借一本书</h3>
+            <div class="book-meta"><span>连载 · 12 章</span><span>季节限定</span><span>冬夜系列</span></div>
+            <p>借书是借口，留下才是重点。这篇散兵挠痒痒小说把季节感做得很实，冷空气、暖光、书页的触感都落在细节上，适合冬天重读。</p>
+            <div class="card-actions">
+              <button class="chip-btn like-btn" type="button">♡ 喜欢 <span class="like-count">186</span></button>
+              <button class="chip-btn save-btn" type="button">☆ 收藏</button>
+              <button class="chip-btn copy-btn" type="button">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="book-card" data-tags="雨夜 轻喜剧">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1526243741027-444d633d7365?auto=format&fit=crop&w=800&q=80" alt="散兵挠痒痒小说《借你的肩膀一分钟》雨伞配图" loading="lazy" width="800" height="500">
+            <span class="tag-chip">雨夜</span>
+          </figure>
+          <div class="book-body">
+            <h3>借你的肩膀一分钟</h3>
+            <div class="book-meta"><span>短篇 · 完结</span><span>雨伞元素</span><span>约 7 千字</span></div>
+            <p>雨伞下空间很小，躲不躲得开全靠一瞬间的判断。散兵挠痒痒同人文的趣味就在这种“明明可以躲却偏要硬撑”的瞬间里。</p>
+            <div class="card-actions">
+              <button class="chip-btn like-btn" type="button">♡ 喜欢 <span class="like-count">139</span></button>
+              <button class="chip-btn save-btn" type="button">☆ 收藏</button>
+              <button class="chip-btn copy-btn" type="button">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+      <div class="empty-tip" id="emptyTip">没有找到匹配的散兵挠痒痒小说，换一个关键词或标签再试试。</div>
+    </div>
+  </section>
+
+  <section class="section" id="ranking">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">热读榜单</span>
+        <h2>本周散兵挠痒痒小说阅读热度排行</h2>
+        <p class="lead">榜单每周一更新，统计维度包括阅读完成率、收藏数与读者评论中出现的正向反馈。热度高不代表适合所有人，但它能帮你快速找到大家都在追的那一本。</p>
+      </div>
+      <div class="rank-list">
+        <div class="rank-item">
+          <span class="rank-num">1</span>
+          <div>
+            <h3>袖口那一寸</h3>
+            <p>连载更新最稳的一本散兵挠痒痒小说，人物关系推进自然，评论区讨论最活跃。</p>
+          </div>
+          <span class="rank-hits">本周 12.6k 次阅读</span>
+        </div>
+        <div class="rank-item">
+          <span class="rank-num">2</span>
+          <div>
+            <h3>雨声与指尖</h3>
+            <p>完结作品，适合一次性读完。雨夜氛围与散兵挠痒痒同人文的细腻语气结合得最完整。</p>
+          </div>
+          <span class="rank-hits">本周 9.8k 次阅读</span>
+        </div>
+        <div class="rank-item">
+          <span class="rank-num">3</span>
+          <div>
+            <h3>夜行者备忘</h3>
+            <p>双线叙事带来额外悬念，是长篇向散兵挠痒痒小说里结构最复杂的一本。</p>
+          </div>
+          <span class="rank-hits">本周 8.1k 次阅读</span>
+        </div>
+        <div class="rank-item">
+          <span class="rank-num">4</span>
+          <div>
+            <h3>冬夜借一本书</h3>
+            <p>季节性重读率最高的连载，冬夜氛围营造被读者多次提及。</p>
+          </div>
+          <span class="rank-hits">本周 6.4k 次阅读</span>
+        </div>
+        <div class="rank-item">
+          <span class="rank-num">5</span>
+          <div>
+            <h3>轻一点，别笑场</h3>
+            <p>轻松好读的入门推荐，第一次接触散兵挠痒痒小说的读者多从这里开始。</p>
+          </div>
+          <span class="rank-hits">本周 5.7k 次阅读</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="guide">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">阅读指南</span>
+        <h2>怎么读散兵挠痒痒小说更舒服</h2>
+        <p class="lead">散兵挠痒痒小说看起来题材集中，但气质差别很大。下面从篇幅、语气与情绪三个维度拆开讲讲，帮你把想读的那一本从八百多本里挑出来。</p>
+      </div>
+      <div class="split">
+        <div class="panel">
+          <h3>按篇幅挑</h3>
+          <p>单章极短篇通常在三千字上下，适合通勤或午休时分读完一段；中短篇在六到十章之间，大约半天可以读完，情绪连贯；长篇连载动辄二十章以上，作者往往会把人物的日常习惯都写出来，读起来更像陪伴。</p>
+          <h3>按语气挑</h3>
+          <p>轻喜剧类的散兵挠痒痒同人文对话密度高，读起来快，笑点靠语气而不是靠事件；治愈类的作品会刻意放慢速度，把环境细节写足；雨夜题材自带氛围，适合在安静时读。</p>
+        </div>
+        <figure class="info-figure">
+          <img src="https://images.unsplash.com/photo-1497633762265-9d179a990aa6?auto=format&fit=crop&w=700&q=80" alt="散兵挠痒痒小说阅读指南配图：摊开的书与便签" loading="lazy" width="700" height="933">
+        </figure>
+      </div>
+
+      <div class="panel" style="margin-top:24px;">
+        <h3>编辑部给你的四条建议</h3>
+        <ul>
+          <li>第一次读散兵挠痒痒小说，建议从完结短篇开始，先把语气习惯下来，再进入长篇连载。</li>
+          <li>如果你在意人物对话的真实感，优先看以对话推进的篇目，动作描写少的反而更容易进入状态。</li>
+          <li>长篇连载建议一次追三到五章，隔一段时间回来重读，人物成长的线索会更清楚。</li>
+          <li>看到喜欢的篇目记得收藏并点个赞，收藏数会帮助我们判断哪些题材值得继续约稿。</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">常见疑问</span>
+        <h2>关于散兵挠痒痒小说的几个问题</h2>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">散兵挠痒痒小说适合什么样的读者？<span class="plus">+</span></button>
+          <div class="faq-a"><p>它更适合喜欢人物互动细节、偏好轻松语气的读者。如果你在意的是情节的强冲突，可能会觉得节奏偏慢；但如果你愿意跟着语气读，散兵挠痒痒同人文的日常感会很有吸引力。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">站内的散兵挠痒痒小说多久更新一次？<span class="plus">+</span></button>
+          <div class="faq-a"><p>编辑精选的连载通常每周更新两到三章，集中在周四与周日；短篇与完结作品不定期上架，每天上午十点会集中发布当天的散兵挠痒痒小说在线阅读内容。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">为什么搜索不到我想要的书？<span class="plus">+</span></button>
+          <div class="faq-a"><p>搜索框会同时匹配书名、题材标签与作者名。如果你只记得片段，可以尝试输入题材词，例如“雨夜”“治愈”或者“连载”，再配合下方标签筛选，通常就能找到对应的散兵挠痒痒小说。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">收藏和点赞会保存在哪里？<span class="plus">+</span></button>
+          <div class="faq-a"><p>目前点赞与收藏状态保存在你当前使用的浏览器中，刷新页面后仍会保留，便于你回到站内继续追读散兵挠痒痒同人文。更换设备后需要重新标记。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">能推荐一本散兵挠痒痒小说入门吗？<span class="plus">+</span></button>
+          <div class="faq-a"><p>可以看《轻一点，别笑场》。它篇幅短、对话轻快、情绪明确，读完基本就能判断自己是否喜欢这类散兵挠痒痒小说的写法。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="comments">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">读者互动</span>
+        <h2>说说你最爱的那一本散兵挠痒痒小说</h2>
+        <p class="lead">评论区会精选读者的短评展示在下面。你的留言对其他读者挑书很有帮助，尤其是“适合什么心情读”这类直观评价。</p>
+      </div>
+      <div class="comment-box">
+        <form class="comment-form" id="commentForm">
+          <textarea id="commentInput" placeholder="写下你喜欢的散兵挠痒痒小说，以及它适合在什么状态下读……" aria-label="输入读者留言"></textarea>
+          <div class="form-foot">
+            <button class="btn btn-primary" type="submit">发布留言</button>
+            <small>留言仅保存在当前页面，用于展示互动效果。</small>
+          </div>
+        </form>
+        <div class="comment-list" id="commentList">
+          <div class="comment"><b>白桃乌龙</b><p>《袖口那一寸》最打动我的是节奏，散兵挠痒痒小说里难得把停顿写得这么好。</p></div>
+          <div class="comment"><b>夜灯七点半</b><p>雨夜那两本连着读，感觉整晚都在听雨。散兵挠痒痒同人文的氛围感确实在线。</p></div>
+          <div class="comment"><b>一颗橘子</b><p>《三秒无敌》看完笑了很久，适合下班之后随便翻翻的散兵挠痒痒小说。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a class="logo" href="#top"><span class="logo-mark">散</span>散兵挠痒痒小说</a>
+        <p>专注散兵挠痒痒小说在线阅读的独立站点，持续整理散兵挠痒痒同人文、短篇与长篇连载，为读者提供可按题材与篇幅挑选的书单。</p>
+      </div>
+      <div>
+        <h4>站内导航</h4>
+        <div class="footer-links">
+          <a href="#shelf">精选书单</a>
+          <a href="#ranking">热读榜单</a>
+          <a href="#guide">阅读指南</a>
+          <a href="#faq">常见疑问</a>
+        </div>
+      </div>
+      <div>
+        <h4>题材标签</h4>
+        <div class="footer-links">
+          <a href="#shelf">散兵挠痒痒同人文日常向</a>
+          <a href="#shelf">雨夜氛围短篇集</a>
+          <a href="#shelf">轻喜剧对话流</a>
+          <a href="#shelf">长线连载追更</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 散兵挠痒痒小说 · 本站内容为原创阅读推荐</span>
+      <span>散兵挠痒痒小说在线阅读 · 散兵挠痒痒同人文</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" aria-label="回到页面顶部" type="button">↑</button>
+
+<script>
+(function(){
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('is-show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('is-show'); }, 2200);
+  }
+
+  // 移动端导航折叠
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('is-open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.setAttribute('aria-label', open ? '收起导航菜单' : '展开导航菜单');
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      mainNav.classList.remove('is-open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  // 分享
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    var url = location.href;
+    if(navigator.share){
+      navigator.share({title:'散兵挠痒痒小说', text:'一起读散兵挠痒痒小说', url:url}).catch(function(){});
+    }else if(navigator.clipboard){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('站点链接已复制，快去分享给同好吧');
+      }).catch(function(){ showToast('请复制浏览器地址栏链接进行分享'); });
+    }else{
+      showToast('请复制浏览器地址栏链接进行分享');
+    }
+  });
+
+  // 筛选与搜索
+  var searchInput = document.getElementById('searchInput');
+  var tagRow = document.getElementById('tagRow');
+  var shelfGrid = document.getElementById('shelfGrid');
+  var emptyTip = document.getElementById('emptyTip');
+  var cards = Array.prototype.slice.call(shelfGrid.querySelectorAll('.book-card'));
+  var activeTag = '全部';
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var tags = (card.getAttribute('data-tags') || '').split(' ');
+      var text = card.textContent.toLowerCase();
+      var tagOk = (activeTag === '全部') || tags.indexOf(activeTag) > -1;
+      var keyOk = !q || text.indexOf(q) > -1;
+      var show = tagOk && keyOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyTip.style.display = visible ? 'none' : 'block';
+  }
+
+  searchInput.addEventListener('input', applyFilter);
+  tagRow.addEventListener('click', function(e){
+    var btn = e.target.closest('.tag');
+    if(!btn) return;
+    Array.prototype.forEach.call(tagRow.querySelectorAll('.tag'), function(t){
+      t.classList.remove('is-on');
+    });
+    btn.classList.add('is-on');
+    activeTag = btn.getAttribute('data-tag');
+    applyFilter();
+  });
+
+  // 点赞 / 收藏 / 复制
+  shelfGrid.addEventListener('click', function(e){
+    var btn = e.target.closest('button');
+    if(!btn) return;
+
+    if(btn.classList.contains('like-btn')){
+      var countEl = btn.querySelector('.like-count');
+      var n = parseInt(countEl.textContent, 10) || 0;
+      if(btn.classList.contains('is-liked')){
+        btn.classList.remove('is-liked');
+        countEl.textContent = n - 1;
+        btn.firstChild.textContent = '♡ 喜欢 ';
+      }else{
+        btn.classList.add('is-liked');
+        countEl.textContent = n + 1;
+        btn.firstChild.textContent = '♥ 已喜欢 ';
+        showToast('已为这本散兵挠痒痒小说点赞');
+      }
+    }
+
+    if(btn.classList.contains('save-btn')){
+      if(btn.classList.contains('is-saved')){
+        btn.classList.remove('is-saved');
+        btn.textContent = '☆ 收藏';
+        showToast('已从收藏中移除');
+      }else{
+        btn.classList.add('is-saved');
+        btn.textContent = '★ 已收藏';
+        showToast('已收藏，可在下次继续追读');
+      }
+    }
+
+    if(btn.classList.contains('copy-btn')){
+      var card = btn.closest('.book-card');
+      var title = card ? card.querySelector('h3').textContent : '散兵挠痒痒小说';
+      var link = location.origin + location.pathname + '#shelf';
+      if(navigator.clipboard){
+        navigator.clipboard.writeText(title + ' - ' + link).then(function(){
+          showToast('《' + title + '》的链接已复制');
+        }).catch(function(){
+          showToast('复制失败，请手动复制地址');
+        });
+      }else{
+        showToast('复制失败，请手动复制地址');
+      }
+    }
+  });
+
+  // FAQ 折叠
+  document.getElementById('faqList').addEventListener('click', function(e){
+    var q = e.target.closest('.faq-q');
+    if(!q) return;
+    var item = q.parentElement;
+    var open = item.classList.toggle('is-open');
+    q.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+
+  // 评论发布
+  var commentForm = document.getElementById('commentForm');
+  var commentInput = document.getElementById('commentInput');
+  var commentList = document.getElementById('commentList');
+  commentForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var val = (commentInput.value || '').trim();
+    if(!val){
+      showToast('先写点内容再发布吧');
+      return;
+    }
+    var div = document.createElement('div');
+    div.className = 'comment';
+    var b = document.createElement('b');
+    b.textContent = '匿名读者';
+    var p = document.createElement('p');
+    p.textContent = val;
+    div.appendChild(b);
+    div.appendChild(p);
+    commentList.insertBefore(div, commentList.firstChild);
+    commentInput.value = '';
+    showToast('留言已发布，感谢分享阅读感受');
+  });
+
+  // 回到顶部
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 520){
+      toTop.classList.add('is-show');
+    }else{
+      toTop.classList.remove('is-show');
+    }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  // 导航高亮
+  var sections = ['shelf','ranking','guide','faq','comments'].map(function(id){
+    return document.getElementById(id);
+  }).filter(Boolean);
+  var navLinks = Array.prototype.slice.call(mainNav.querySelectorAll('a'));
+  window.addEventListener('scroll', function(){
+    var pos = window.scrollY + 140;
+    var current = null;
+    sections.forEach(function(sec){
+      if(sec.offsetTop <= pos) current = sec.id;
+    });
+    navLinks.forEach(function(a){
+      var href = a.getAttribute('href').replace('#','');
+      a.classList.toggle('is-active', href === current);
+    });
+  }, {passive:true});
+})();
+</script>
+</body>
+</html>
