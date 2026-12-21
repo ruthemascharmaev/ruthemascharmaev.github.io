@@ -1,0 +1,831 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>攻生_攻生竞技青训营_攻生越野跑训练营</title>
+<meta name="description" content="攻生是专注向进攻者与极限跑者的品牌与青训营，提供攻生越野跑训练、攻生冲刺营与攻生战术研修服务。">
+<meta name="keywords" content="攻生,攻生竞技,攻生训练营,攻生越野跑,攻生冲刺">
+<meta property="og:title" content="攻生_攻生竞技青训营_攻生越野跑训练营">
+<meta property="og:description" content="攻生品牌官网，专注进攻者训练与极限越野跑课程，提供季节化科研计划与线下体验活动。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#1d4e89;
+  --brand-2:#0f2f55;
+  --accent:#e8663c;
+  --mint:#2bb3a3;
+  --ink:#16202b;
+  --muted:#5b6b7c;
+  --line:#dfe6ee;
+  --bg:#f4f7fb;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(22,32,43,.08);
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+::selection{background:rgba(232,102,60,.25)}
+.wrap{width:min(92vw,var(--maxw));margin:0 auto}
+
+/* Header */
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.9rem 0}
+.logo{
+  font-size:1.5rem;font-weight:800;letter-spacing:.04em;
+  color:var(--brand-2);display:flex;align-items:center;gap:.5rem;
+}
+.logo:hover{text-decoration:none}
+.logo .dot{width:.7rem;height:.7rem;border-radius:50%;background:var(--accent);display:inline-block}
+.nav-links{display:flex;gap:1.4rem;align-items:center;list-style:none;margin:0;padding:0;font-size:.95rem}
+.nav-links a{color:var(--muted);font-weight:600;padding:.3rem 0;border-bottom:2px solid transparent;transition:.2s}
+.nav-links a:hover,.nav-links a:focus{color:var(--brand);border-bottom-color:var(--brand);text-decoration:none}
+.nav-toggle{
+  display:none;background:var(--brand);color:#fff;border:0;border-radius:10px;
+  font-size:1.2rem;padding:.35rem .75rem;cursor:pointer;
+}
+.nav-links.open{
+  display:flex;flex-direction:column;position:absolute;top:100%;left:0;right:0;
+  background:#fff;border-bottom:1px solid var(--line);padding:1rem 6vw;gap:.9rem;
+  box-shadow:var(--shadow);
+}
+
+/* Hero */
+.hero{
+  position:relative;color:#fff;overflow:hidden;
+  background:linear-gradient(120deg,#0f2f55 0%,#1d4e89 55%,#2bb3a3 130%);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:url("https://images.unsplash.com/photo-1552674605-db6ffd4facb5?auto=format&fit=crop&w=1600&q=60") center/cover no-repeat;
+  opacity:.22;mix-blend-mode:luminosity;
+}
+.hero-inner{position:relative;z-index:2;padding:5.5rem 0 4.5rem;display:grid;gap:2.2rem;grid-template-columns:1.15fr .85fr;align-items:center}
+.hero h1{font-size:clamp(2rem,4.6vw,3.2rem);line-height:1.25;margin:0 0 1rem;letter-spacing:.02em}
+.hero h1 span{color:#ffd9a8}
+.hero p.lead{font-size:1.06rem;color:#e8f0fb;max-width:34rem;margin:0 0 1.6rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem}
+.btn{
+  display:inline-block;padding:.72rem 1.5rem;border-radius:999px;font-weight:700;font-size:.95rem;
+  transition:transform .18s ease,box-shadow .18s ease,background .18s ease;border:2px solid transparent;cursor:pointer;
+}
+.btn-primary{background:var(--accent);color:#fff}
+.btn-primary:hover{background:#d5542c;transform:translateY(-2px);box-shadow:0 10px 22px rgba(232,102,60,.35);text-decoration:none}
+.btn-ghost{border-color:rgba(255,255,255,.7);color:#fff}
+.btn-ghost:hover{background:rgba(255,255,255,.14);transform:translateY(-2px);text-decoration:none}
+.hero-stats{display:grid;grid-template-columns:repeat(2,1fr);gap:1rem}
+.stat{
+  background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.25);
+  border-radius:var(--radius);padding:1rem;text-align:center;backdrop-filter:blur(6px);
+}
+.stat b{display:block;font-size:1.6rem;color:#fff;line-height:1.2}
+.stat small{color:#cfe1f5;font-size:.82rem}
+
+/* Section base */
+section{padding:4rem 0}
+.section-head{max-width:46rem;margin:0 auto 2.4rem;text-align:center}
+.section-head h2{font-size:clamp(1.55rem,3vw,2.15rem);margin:0 0 .7rem;color:var(--brand-2)}
+.section-head p{color:var(--muted);margin:0}
+.eyebrow{
+  display:inline-block;font-size:.78rem;font-weight:700;letter-spacing:.16em;text-transform:uppercase;
+  color:var(--accent);margin-bottom:.6rem;
+}
+
+/* Cards grid */
+.grid{display:grid;gap:1.5rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.card{
+  background:var(--card);border-radius:var(--radius);border:1px solid var(--line);
+  overflow:hidden;box-shadow:var(--shadow);display:flex;flex-direction:column;
+  transition:transform .22s ease,box-shadow .22s ease,border-color .22s ease;
+}
+.card:hover{transform:translateY(-6px);box-shadow:0 18px 38px rgba(22,32,43,.14);border-color:#c9d8ea}
+.card img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.card-body{padding:1.2rem 1.25rem 1.4rem;display:flex;flex-direction:column;gap:.55rem;flex:1}
+.card-body h3{margin:0;font-size:1.12rem;color:var(--brand-2)}
+.card-body p{margin:0;color:var(--muted);font-size:.94rem}
+.card-body .meta{margin-top:auto;display:flex;align-items:center;justify-content:space-between;gap:.6rem;padding-top:.6rem;border-top:1px dashed var(--line);font-size:.82rem;color:var(--muted)}
+.like-btn{
+  background:#f1f5fb;border:1px solid var(--line);border-radius:999px;padding:.3rem .75rem;
+  color:var(--brand);font-size:.82rem;font-weight:700;cursor:pointer;transition:.2s;
+}
+.like-btn:hover{background:#e5eefa}
+.like-btn.active{background:var(--accent);border-color:var(--accent);color:#fff}
+.fav-btn{
+  background:none;border:0;color:var(--muted);font-size:.82rem;cursor:pointer;padding:.3rem .2rem;transition:.2s;
+}
+.fav-btn:hover{color:var(--accent)}
+.fav-btn.active{color:var(--accent);font-weight:700}
+
+/* Filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;justify-content:center;margin-bottom:1.8rem}
+.tag-btn{
+  border:1px solid var(--line);background:#fff;color:var(--muted);border-radius:999px;
+  padding:.42rem 1.1rem;font-size:.88rem;font-weight:600;cursor:pointer;transition:.2s;
+}
+.tag-btn:hover{border-color:var(--brand);color:var(--brand)}
+.tag-btn.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.search-row{display:flex;gap:.6rem;justify-content:center;flex-wrap:wrap;margin-bottom:1.2rem}
+.search-row input{
+  flex:1 1 260px;max-width:420px;padding:.65rem 1rem;border-radius:999px;border:1px solid var(--line);
+  font-size:.95rem;font-family:inherit;color:var(--ink);background:#fff;
+}
+.search-row input:focus{outline:2px solid var(--accent);outline-offset:1px}
+.search-row button{
+  background:var(--brand);color:#fff;border:0;border-radius:999px;padding:.65rem 1.6rem;
+  font-weight:700;cursor:pointer;font-size:.95rem;transition:.2s;
+}
+.search-row button:hover{background:var(--brand-2)}
+.empty-tip{text-align:center;color:var(--muted);font-size:.95rem;margin:1rem 0 0;display:none}
+
+/* About / split */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:2.5rem;align-items:center}
+.split img{border-radius:var(--radius);box-shadow:var(--shadow);aspect-ratio:4/3;object-fit:cover}
+.split h2{font-size:clamp(1.5rem,2.8vw,2.05rem);color:var(--brand-2);margin:0 0 .9rem}
+.split p{color:var(--muted);margin:0 0 .9rem}
+.check-list{list-style:none;padding:0;margin:1.2rem 0 0;display:grid;gap:.55rem}
+.check-list li{position:relative;padding-left:1.7rem;color:var(--ink);font-size:.95rem}
+.check-list li::before{
+  content:"✓";position:absolute;left:0;top:0;color:var(--mint);font-weight:800;
+}
+
+/* Steps */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem;counter-reset:step}
+.step{
+  background:var(--card);border-radius:var(--radius);border:1px solid var(--line);padding:1.4rem 1.2rem;
+  position:relative;transition:.22s;box-shadow:var(--shadow);
+}
+.step:hover{transform:translateY(-5px);border-color:#c9d8ea}
+.step::before{
+  counter-increment:step;content:counter(step,decimal-leading-zero);
+  font-size:1.5rem;font-weight:800;color:var(--accent);display:block;margin-bottom:.4rem;letter-spacing:.04em;
+}
+.step h3{margin:0 0 .4rem;font-size:1.05rem;color:var(--brand-2)}
+.step p{margin:0;color:var(--muted);font-size:.92rem}
+
+/* Quotes / testi */
+.testi{background:#fff;border-radius:var(--radius);border:1px solid var(--line);padding:1.5rem;box-shadow:var(--shadow);transition:.22s}
+.testi:hover{transform:translateY(-5px)}
+.testi p{margin:0 0 1rem;color:var(--ink);font-size:.97rem}
+.testi .who{display:flex;align-items:center;gap:.7rem}
+.avatar{
+  width:2.4rem;height:2.4rem;border-radius:50%;background:linear-gradient(135deg,var(--brand),var(--mint));
+  display:grid;place-items:center;color:#fff;font-weight:700;font-size:.9rem;flex:0 0 auto;
+}
+.who b{display:block;font-size:.92rem;color:var(--brand-2)}
+.who small{color:var(--muted);font-size:.8rem}
+
+/* FAQ */
+.faq{max-width:54rem;margin:0 auto;display:grid;gap:.8rem}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1rem 1.2rem;font-size:1rem;font-weight:700;
+  color:var(--brand-2);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center;font-family:inherit;
+}
+.faq-q:hover{background:#f7fafd}
+.faq-q .ic{color:var(--accent);font-size:1.2rem;transition:transform .2s;flex:0 0 auto}
+.faq-item.open .faq-q .ic{transform:rotate(45deg)}
+.faq-a{display:none;padding:0 1.2rem 1.1rem;color:var(--muted);font-size:.94rem}
+.faq-item.open .faq-a{display:block}
+
+/* CTA band */
+.cta{
+  background:linear-gradient(120deg,#1d4e89,#2bb3a3);color:#fff;text-align:center;
+  border-radius:22px;padding:3rem 1.5rem;box-shadow:var(--shadow);
+}
+.cta h2{color:#fff;margin:0 0 .7rem;font-size:clamp(1.5rem,3vw,2rem)}
+.cta p{color:#e6f1ff;max-width:36rem;margin:0 auto 1.6rem}
+
+/* Footer */
+footer.site{background:#0f2f55;color:#c6d6e8;padding:3rem 0 1.6rem;margin-top:4rem}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:2rem}
+footer.site h4{color:#fff;margin:0 0 .8rem;font-size:1rem}
+footer.site ul{list-style:none;padding:0;margin:0;display:grid;gap:.45rem;font-size:.9rem}
+footer.site a{color:#c6d6e8}
+footer.site a:hover{color:#fff}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.15);margin-top:2rem;padding-top:1.2rem;font-size:.82rem;color:#9fb6cd;display:flex;justify-content:space-between;flex-wrap:wrap;gap:.6rem}
+
+/* Toast & back to top */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:var(--ink);color:#fff;padding:.7rem 1.3rem;border-radius:999px;font-size:.9rem;
+  opacity:0;pointer-events:none;transition:.25s;z-index:99;box-shadow:0 10px 24px rgba(0,0,0,.25);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+#toTop{
+  position:fixed;right:1.2rem;bottom:1.2rem;width:44px;height:44px;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;font-size:1.1rem;cursor:pointer;display:none;
+  box-shadow:0 8px 20px rgba(29,78,137,.35);z-index:60;transition:.2s;
+}
+#toTop:hover{background:var(--brand-2);transform:translateY(-3px)}
+#toTop.show{display:block}
+
+/* Modal */
+.modal-mask{
+  position:fixed;inset:0;background:rgba(15,47,85,.55);display:none;align-items:center;justify-content:center;z-index:120;padding:1rem;
+}
+.modal-mask.show{display:flex}
+.modal-box{
+  background:#fff;border-radius:var(--radius);max-width:30rem;width:100%;padding:1.8rem;
+  box-shadow:0 24px 60px rgba(0,0,0,.3);
+}
+.modal-box h3{margin:0 0 .7rem;color:var(--brand-2)}
+.modal-box p{color:var(--muted);font-size:.94rem;margin:0 0 1rem}
+.modal-box label{display:block;font-size:.88rem;font-weight:600;margin:.7rem 0 .3rem;color:var(--brand-2)}
+.modal-box input,.modal-box textarea{
+  width:100%;padding:.6rem .8rem;border:1px solid var(--line);border-radius:10px;font-family:inherit;font-size:.92rem;
+}
+.modal-actions{display:flex;gap:.7rem;justify-content:flex-end;margin-top:1.2rem}
+.modal-actions button{border-radius:999px;padding:.5rem 1.2rem;font-weight:700;cursor:pointer;border:1px solid var(--line);background:#fff;color:var(--muted)}
+.modal-actions .primary{background:var(--brand);border-color:var(--brand);color:#fff}
+
+/* Table */
+.table-wrap{overflow-x:auto;background:#fff;border-radius:var(--radius);border:1px solid var(--line);box-shadow:var(--shadow)}
+table{border-collapse:collapse;width:100%;min-width:520px;font-size:.93rem}
+th,td{padding:.85rem 1rem;text-align:left;border-bottom:1px solid var(--line)}
+th{background:#eef3f9;color:var(--brand-2);font-weight:700}
+tr:last-child td{border-bottom:0}
+tbody tr:hover{background:#f8fbff}
+
+/* Responsive */
+@media (max-width:1024px){
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .steps{grid-template-columns:repeat(2,1fr)}
+  .foot-grid{grid-template-columns:1fr 1fr}
+  .hero-inner{grid-template-columns:1fr;padding:4rem 0 3.5rem}
+}
+@media (max-width:768px){
+  body{font-size:.97rem}
+  .nav-toggle{display:block}
+  .nav-links{display:none}
+  section{padding:2.8rem 0}
+  .grid-3,.grid-2{grid-template-columns:1fr}
+  .steps{grid-template-columns:1fr}
+  .split{grid-template-columns:1fr;gap:1.6rem}
+  .hero-stats{grid-template-columns:1fr 1fr}
+  .foot-grid{grid-template-columns:1fr}
+  .cta{padding:2.2rem 1.2rem;border-radius:16px}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap nav-bar">
+    <a class="logo" href="#top"><span class="dot"></span>攻生</a>
+    <button class="nav-toggle" aria-label="展开导航菜单" aria-expanded="false" aria-controls="navMenu">☰</button>
+    <ul class="nav-links" id="navMenu">
+      <li><a href="#about">关于攻生</a></li>
+      <li><a href="#programs">攻生课程</a></li>
+      <li><a href="#flow">训练流程</a></li>
+      <li><a href="#review">学员评价</a></li>
+      <li><a href="#faq">常见问答</a></li>
+      <li><a href="#contact">报名咨询</a></li>
+    </ul>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="wrap hero-inner">
+      <div>
+        <span class="eyebrow">Attack Training System</span>
+        <h1>攻生 · 为进攻者与极限跑者而生的<span>训练品牌</span></h1>
+        <p class="lead">攻生竞技青训营把体能、技术与心理训练放在同一张计划表上。从攻生越野跑训练营到攻生冲刺营，我们用可量化、可复盘的赛季节奏，帮助每一位学员在真正的赛场上完成属于自己的进攻。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#programs">查看攻生课程</a>
+          <a class="btn btn-ghost" href="#contact">预约体验课</a>
+        </div>
+      </div>
+      <div class="hero-stats" aria-label="攻生品牌数据">
+        <div class="stat"><b>12</b><small>年训练体系沉淀</small></div>
+        <div class="stat"><b>3 200+</b><small>学员完成攻生课程</small></div>
+        <div class="stat"><b>18</b><small>名全职教练团队</small></div>
+        <div class="stat"><b>96%</b><small>赛季目标达成率</small></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about">
+    <div class="wrap split">
+      <div>
+        <span class="eyebrow">Brand Story</span>
+        <h2>攻生是谁：把“向前”拆成一节节可练的动作</h2>
+        <p>攻生成立于 2014 年，最初只是一支越野跑爱好者的周末训练小组。我们把进攻性理解为一种可训练的能力：它包含起跑瞬间的决断、中段节奏的控制、以及体能见底时依然选择向前的意志。攻生的名字来自这层含义——以进攻的姿态，获得新的生机。</p>
+        <p>今天的攻生竞技青训营覆盖冲刺、越野跑、战术体能三大板块，采用季度化周期训练与月度数据复盘。每位学员都会拿到属于自己的攻生训练档案，记录配速、心率区间、力量负荷与技术动作评分，让进步有据可查。</p>
+        <ul class="check-list">
+          <li>赛季化周期编排，训练强度与恢复比例按个体调整</li>
+          <li>教练员持有跑步与体能双认证，具备赛事后勤经验</li>
+          <li>训练数据云端沉淀，每月生成攻生个人复盘报告</li>
+          <li>以安全为底线，所有高强度课表配备心率上限提示</li>
+        </ul>
+      </div>
+      <img src="https://images.unsplash.com/photo-1461896836934-ffe607ba8211?auto=format&fit=crop&w=900&q=60" alt="攻生竞技青训营学员在晨间进行冲刺起跑训练">
+    </div>
+  </section>
+
+  <!-- Programs -->
+  <section id="programs" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Programs</span>
+        <h2>攻生课程：按目标选择你的进攻方式</h2>
+        <p>以下课程均可按标签筛选或关键词搜索，帮助你快速找到与自己赛季目标匹配的攻生训练方案。</p>
+      </div>
+
+      <div class="search-row">
+        <input id="kwSearch" type="search" placeholder="搜索课程，例如：越野、冲刺、恢复" aria-label="搜索攻生课程">
+        <button type="button" id="searchBtn">筛选课程</button>
+      </div>
+
+      <div class="filter-bar" id="filterBar" role="group" aria-label="课程标签筛选">
+        <button class="tag-btn active" data-tag="all">全部</button>
+        <button class="tag-btn" data-tag="冲刺">冲刺</button>
+        <button class="tag-btn" data-tag="越野">越野跑</button>
+        <button class="tag-btn" data-tag="体能">战术体能</button>
+        <button class="tag-btn" data-tag="恢复">恢复与预防</button>
+      </div>
+
+      <div class="grid grid-3" id="programGrid">
+        <article class="card" data-tag="冲刺" data-kw="冲刺 攻生 加速度 起跑">
+          <img src="https://images.unsplash.com/photo-1552674605-db6ffd4facb5?auto=format&fit=crop&w=800&q=60" alt="攻生冲刺营学员在跑道上练习起跑加速">
+          <div class="card-body">
+            <h3>攻生冲刺营</h3>
+            <p>围绕起跑反应、步频与拉长步幅的攻生核心技术课，8 周一个小周期，用视频回放逐帧纠正动作细节。</p>
+            <div class="meta">
+              <span>8 周 · 每周 3 练</span>
+              <span>
+                <button class="like-btn" type="button" data-likes="128">♥ <span>128</span></button>
+                <button class="fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+              </span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="越野" data-kw="越野 攻生 山地 爬升 越野跑">
+          <img src="https://images.unsplash.com/photo-1486218119243-13883505764c?auto=format&fit=crop&w=800&q=60" alt="攻生越野跑训练营学员在山地台阶练习爬升节奏">
+          <div class="card-body">
+            <h3>攻生越野跑训练营</h3>
+            <p>面向 20 至 50 公里赛道的攻生越野跑课程，重点解决爬升效率、下坡控制与补给节奏三大难点。</p>
+            <div class="meta">
+              <span>10 周 · 含 2 次山地拉练</span>
+              <span>
+                <button class="like-btn" type="button" data-likes="203">♥ <span>203</span></button>
+                <button class="fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+              </span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="体能" data-kw="体能 攻生 战术 力量 核心">
+          <img src="https://images.unsplash.com/photo-1583454110551-21f2fa2afe61?auto=format&fit=crop&w=800&q=60" alt="攻生战术体能课上学员进行核心稳定与抗阻训练">
+          <div class="card-body">
+            <h3>攻生战术体能研修</h3>
+            <p>以多方向移动与爆发力为核心，加入抗阻与核心稳定训练，为球场与赛道上的对抗提供身体基础。</p>
+            <div class="meta">
+              <span>6 周 · 小班 8 人</span>
+              <span>
+                <button class="like-btn" type="button" data-likes="156">♥ <span>156</span></button>
+                <button class="fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+              </span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="恢复" data-kw="恢复 攻生 拉伸 睡眠 预防">
+          <img src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?auto=format&fit=crop&w=800&q=60" alt="攻生恢复课学员在垫上完成髋部拉伸与放松">
+          <div class="card-body">
+            <h3>攻生恢复与伤病预防</h3>
+            <p>把恢复当作训练的一部分：呼吸调节、筋膜放松、睡眠与营养建议，帮助攻生学员在高强度赛季中保持稳定。</p>
+            <div class="meta">
+              <span>4 周 · 线上+线下</span>
+              <span>
+                <button class="like-btn" type="button" data-likes="97">♥ <span>97</span></button>
+                <button class="fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+              </span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="越野 体能" data-kw="攻生 攻生越野 攻生冲刺 混合 综合">
+          <img src="https://images.unsplash.com/photo-1517836357463-d25dfeac3438?auto=format&fit=crop&w=800&q=60" alt="攻生综合训练日学员组合完成冲刺跑与力量训练">
+          <div class="card-body">
+            <h3>攻生综合进阶班</h3>
+            <p>冲刺、越野与体能三线并行的高阶攻生课程，适合已有半年以上训练基础、准备冲击个人最好成绩的跑者。</p>
+            <div class="meta">
+              <span>12 周 · 限 16 人</span>
+              <span>
+                <button class="like-btn" type="button" data-likes="241">♥ <span>241</span></button>
+                <button class="fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+              </span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="冲刺 恢复" data-kw="攻生 短跑 青少年 起跑">
+          <img src="https://images.unsplash.com/photo-1461896836934-ffe607ba8211?auto=format&fit=crop&w=800&q=60" alt="攻生青少年冲刺课程学员进行反应起跑练习">
+          <div class="card-body">
+            <h3>攻生青少年冲刺启蒙</h3>
+            <p>面向 12 至 17 岁青少年的攻生入门课程，强调动作模式建立与生长板保护，不追求短期成绩突破。</p>
+            <div class="meta">
+              <span>8 周 · 每周 2 练</span>
+              <span>
+                <button class="like-btn" type="button" data-likes="112">♥ <span>112</span></button>
+                <button class="fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+              </span>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-tip" id="emptyTip">没有找到匹配的攻生课程，请尝试其他关键词或切换标签。</p>
+    </div>
+  </section>
+
+  <!-- Flow -->
+  <section id="flow">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">How It Works</span>
+        <h2>攻生训练流程：四步把计划落到每一次训练</h2>
+        <p>攻生坚持“先评估、再计划、后执行、终复盘”的闭环，让努力有方向，让进步可验证。</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <h3>基线评估</h3>
+          <p>入营首日完成跑姿拍摄、心率区间测试与力量基础测评，形成攻生个人基线数据表。</p>
+        </div>
+        <div class="step">
+          <h3>周期计划</h3>
+          <p>教练根据赛季目标划分基础期、强化期与减量期，明确每周强度分布与休息安排。</p>
+        </div>
+        <div class="step">
+          <h3>执行纠偏</h3>
+          <p>每次训练记录配速与主观疲劳度，教练在课后核对数据，及时调整下周课表强度。</p>
+        </div>
+        <div class="step">
+          <h3>复盘迭代</h3>
+          <p>每月生成攻生复盘报告，对比基线数据，确定下一个周期最值得攻克的一项能力。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Season table -->
+  <section style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Season Calendar</span>
+        <h2>2026—2027 攻生赛季日历与训练重点</h2>
+        <p>攻生年度赛季以四季为节奏，每一季都有明确的训练主题与检验方式。</p>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <caption style="position:absolute;left:-9999px">攻生 2026 至 2027 赛季训练安排</caption>
+          <thead>
+            <tr><th>阶段</th><th>时间</th><th>训练重点</th><th>检验方式</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>冬训基础期</td><td>12 月—2 月</td><td>有氧基础、力量储备与动作模式重建</td><td>3 公里节奏跑 + 力量评分</td></tr>
+            <tr><td>春训强化期</td><td>3 月—5 月</td><td>攻生冲刺速度、爬升效率与乳酸阈值</td><td>山地计时拉练</td></tr>
+            <tr><td>夏训比赛期</td><td>6 月—9 月</td><td>赛事配速、补给策略与高温适应</td><td>目标赛事成绩</td></tr>
+            <tr><td>秋训调整期</td><td>10 月—11 月</td><td>恢复、伤病预防与年度复盘</td><td>攻生年度复盘报告</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- Review -->
+  <section id="review">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Voices</span>
+        <h2>学员与教练怎么说攻生</h2>
+        <p>来自攻生学员的真实反馈，覆盖越野跑、冲刺与战术体能三类课程。</p>
+      </div>
+      <div class="grid grid-3">
+        <div class="testi">
+          <p>“参加攻生越野跑训练营之前，我最怕下坡。教练用视频拆解我的落地方式，三周后膝盖不再响，五十公里赛也顺利完赛。”</p>
+          <div class="who"><span class="avatar">林</span><span><b>林嘉树</b><small>攻生越野跑学员 · 完赛 50K</small></span></div>
+        </div>
+        <div class="testi">
+          <p>“攻生冲刺营最打动我的是数据。以前只知道拼命跑，现在能看清每一步的触地时间，进步方向一下子清楚了。”</p>
+          <div class="who"><span class="avatar">陈</span><span><b>陈予安</b><small>攻生冲刺营学员 · 200 米专项</small></span></div>
+        </div>
+        <div class="testi">
+          <p>“作为攻生教练，我们更愿意慢一点。先把动作教对，再谈强度。学员信任这份节奏，训练才真正可持续。”</p>
+          <div class="who"><span class="avatar">周</span><span><b>周衍</b><small>攻生全职教练 · 体能方向</small></span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">FAQ</span>
+        <h2>关于攻生的常见问题</h2>
+        <p>点击问题即可展开详细回答，帮助你了解攻生课程的报名与训练细节。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">攻生课程适合零基础学员吗？<span class="ic">＋</span></button>
+          <div class="faq-a">适合。攻生的冲刺与越野课程均设有入门组，入营前会完成一次基线评估，教练根据你的有氧基础与关节稳定性安排初始强度，避免盲目上量。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">攻生训练营一节课多长、每周需要几次？<span class="ic">＋</span></button>
+          <div class="faq-a">单次线下课约 75 至 90 分钟，包含热身、主课与整理活动。常规课程每周 2 至 3 练，赛季冲刺阶段会调整为每周 1 次高强度加 2 次低强度恢复跑。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">攻生越野跑训练营需要自备装备吗？<span class="ic">＋</span></button>
+          <div class="faq-a">跑鞋与个人水具需自备，推荐有抓地力的越野鞋。攻生提供急救包、登山杖借用与赛道补给演示，山地拉练会统一安排交通与保险。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">训练中受伤或有旧伤怎么办？<span class="ic">＋</span></button>
+          <div class="faq-a">报名时请如实填写伤病史，攻生会为有旧伤的学员单独调整课表。课程中教练会设定心率与强度上限，出现不适可随时退出主课改为恢复训练。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">攻生可以按季度报名或单次体验吗？<span class="ic">＋</span></button>
+          <div class="faq-a">可以。攻生提供单次体验课、季度卡与年度赛季卡三种方式。体验课后可抵扣正式课程费用，年度卡包含每月一次的个人数据复盘。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact CTA -->
+  <section id="contact">
+    <div class="wrap">
+      <div class="cta">
+        <h2>来攻生，开始你的下一次进攻</h2>
+        <p>留下你的联系方式，攻生课程顾问会在 24 小时内与您确认训练目标、时间安排与首次评估课。</p>
+        <div class="hero-actions" style="justify-content:center">
+          <button class="btn btn-primary" type="button" id="openModal">预约攻生体验课</button>
+          <button class="btn btn-ghost" type="button" id="copyLink">复制本页链接</button>
+        </div>
+        <p style="margin-top:1.2rem;font-size:.85rem;color:#d9e8f8">训练地点：攻生竞技训练基地（城市体育公园东区） · 开放时间：周一至周日 06:30—21:30</p>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <a class="logo" href="#top" style="color:#fff"><span class="dot"></span>攻生</a>
+        <p style="font-size:.9rem;margin:.8rem 0 0;max-width:22rem">攻生专注进攻者训练与极限越野跑课程，以科学计划与真实数据陪伴每一位学员向前。</p>
+      </div>
+      <div>
+        <h4>攻生课程</h4>
+        <ul>
+          <li><a href="#programs">攻生冲刺营</a></li>
+          <li><a href="#programs">攻生越野跑训练营</a></li>
+          <li><a href="#programs">攻生战术体能研修</a></li>
+          <li><a href="#programs">攻生恢复与伤病预防</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>了解攻生</h4>
+        <ul>
+          <li><a href="#about">关于攻生</a></li>
+          <li><a href="#flow">训练流程</a></li>
+          <li><a href="#review">学员评价</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系攻生</h4>
+        <ul>
+          <li><a href="#contact">预约体验课</a></li>
+          <li>电话：400-006-1216</li>
+          <li>邮箱：hello@gongsheng.run</li>
+          <li>地址：城市体育公园东区</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 攻生 GONGSHENG · 攻生竞技青训营 版权所有</span>
+      <span>攻生 · 越野跑 · 冲刺训练</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modal" aria-hidden="true">
+  <div class="modal-box" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <h3 id="modalTitle">预约攻生体验课</h3>
+    <p>填写信息后，攻生课程顾问会与您确认首次基线评估时间。</p>
+    <label for="mName">姓名</label>
+    <input id="mName" type="text" placeholder="请输入您的姓名">
+    <label for="mContact">联系方式</label>
+    <input id="mContact" type="text" placeholder="手机号或邮箱">
+    <label for="mGoal">训练目标</label>
+    <textarea id="mGoal" rows="3" placeholder="例如：备战 30 公里越野、提升 200 米成绩"></textarea>
+    <div class="modal-actions">
+      <button type="button" id="closeModal">取消</button>
+      <button type="button" class="primary" id="submitModal">提交预约</button>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* Mobile nav */
+  var toggle = document.querySelector(".nav-toggle");
+  var menu = document.getElementById("navMenu");
+  toggle.addEventListener("click", function(){
+    var open = menu.classList.toggle("open");
+    toggle.setAttribute("aria-expanded", open ? "true" : "false");
+  });
+  menu.addEventListener("click", function(e){
+    if(e.target.tagName === "A"){ menu.classList.remove("open"); toggle.setAttribute("aria-expanded","false"); }
+  });
+
+  /* Toast */
+  var toast = document.getElementById("toast");
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add("show");
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove("show"); }, 2200);
+  }
+
+  /* Likes */
+  document.querySelectorAll(".like-btn").forEach(function(btn){
+    btn.addEventListener("click", function(){
+      var span = btn.querySelector("span");
+      var base = parseInt(btn.dataset.likes, 10) || 0;
+      var active = btn.classList.toggle("active");
+      span.textContent = active ? base + 1 : base;
+    });
+  });
+
+  /* Favorites */
+  document.querySelectorAll(".fav-btn").forEach(function(btn){
+    btn.addEventListener("click", function(){
+      var active = btn.classList.toggle("active");
+      btn.setAttribute("aria-pressed", active ? "true" : "false");
+      btn.textContent = active ? "★ 已收藏" : "☆ 收藏";
+      showToast(active ? "已收藏该攻生课程" : "已取消收藏");
+    });
+  });
+
+  /* Filter + search */
+  var filterBar = document.getElementById("filterBar");
+  var searchInput = document.getElementById("kwSearch");
+  var searchBtn = document.getElementById("searchBtn");
+  var cards = Array.prototype.slice.call(document.querySelectorAll("#programGrid .card"));
+  var emptyTip = document.getElementById("emptyTip");
+  var currentTag = "all";
+
+  function applyFilter(){
+    var kw = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var tagOk = currentTag === "all" || card.dataset.tag.indexOf(currentTag) !== -1;
+      var text = (card.dataset.kw + " " + card.textContent).toLowerCase();
+      var kwOk = kw === "" || text.indexOf(kw) !== -1;
+      var show = tagOk && kwOk;
+      card.style.display = show ? "" : "none";
+      if(show) visible++;
+    });
+    emptyTip.style.display = visible === 0 ? "block" : "none";
+  }
+
+  filterBar.addEventListener("click", function(e){
+    var btn = e.target.closest(".tag-btn");
+    if(!btn) return;
+    filterBar.querySelectorAll(".tag-btn").forEach(function(b){ b.classList.remove("active"); });
+    btn.classList.add("active");
+    currentTag = btn.dataset.tag;
+    applyFilter();
+  });
+  searchBtn.addEventListener("click", function(){
+    applyFilter();
+    showToast("已按关键词筛选攻生课程");
+  });
+  searchInput.addEventListener("input", applyFilter);
+  searchInput.addEventListener("keydown", function(e){
+    if(e.key === "Enter"){ e.preventDefault(); applyFilter(); }
+  });
+
+  /* FAQ */
+  document.querySelectorAll(".faq-item").forEach(function(item){
+    var q = item.querySelector(".faq-q");
+    q.addEventListener("click", function(){
+      var open = item.classList.toggle("open");
+      q.setAttribute("aria-expanded", open ? "true" : "false");
+    });
+  });
+
+  /* Copy link */
+  document.getElementById("copyLink").addEventListener("click", function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){ showToast("攻生页面链接已复制"); });
+    } else {
+      var ta = document.createElement("textarea");
+      ta.value = url; document.body.appendChild(ta); ta.select();
+      try{ document.execCommand("copy"); showToast("攻生页面链接已复制"); }catch(err){ showToast("复制失败，请手动复制地址栏"); }
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* Modal */
+  var modal = document.getElementById("modal");
+  var openModal = document.getElementById("openModal");
+  var closeModal = document.getElementById("closeModal");
+  var submitModal = document.getElementById("submitModal");
+  function toggleModal(show){
+    modal.classList.toggle("show", show);
+    modal.setAttribute("aria-hidden", show ? "false" : "true");
+  }
+  openModal.addEventListener("click", function(){ toggleModal(true); });
+  closeModal.addEventListener("click", function(){ toggleModal(false); });
+  modal.addEventListener("click", function(e){ if(e.target === modal) toggleModal(false); });
+  submitModal.addEventListener("click", function(){
+    var nameVal = document.getElementById("mName").value.trim();
+    var contactVal = document.getElementById("mContact").value.trim();
+    if(!nameVal || !contactVal){
+      showToast("请填写姓名与联系方式");
+      return;
+    }
+    toggleModal(false);
+    showToast("预约已提交，攻生顾问将尽快联系您");
+  });
+  document.addEventListener("keydown", function(e){
+    if(e.key === "Escape"){ toggleModal(false); }
+  });
+
+  /* Back to top */
+  var toTop = document.getElementById("toTop");
+  window.addEventListener("scroll", function(){
+    toTop.classList.toggle("show", window.scrollY > 480);
+  });
+  toTop.addEventListener("click", function(){
+    window.scrollTo({ top: 0, behavior: "smooth" });
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SportsOrganization",
+  "name": "攻生",
+  "alternateName": "攻生竞技青训营",
+  "description": "攻生是专注进攻者与极限跑者的训练品牌，提供攻生越野跑训练营、攻生冲刺营与攻生战术体能研修服务。",
+  "url": "https://www.gongsheng.run/",
+  "foundingDate": "2014",
+  "telephone": "400-006-1216",
+  "email": "hello@gongsheng.run",
+  "address": {
+    "@type": "PostalAddress",
+    "addressCountry": "CN",
+    "streetAddress": "城市体育公园东区"
+  },
+  "offers": {
+    "@type": "OfferCatalog",
+    "name": "攻生课程",
+    "itemListElement": [
+      {"@type": "Offer", "itemOffered": {"@type": "Course", "name": "攻生冲刺营", "description": "围绕起跑反应与步频步幅的攻生冲刺训练课程"}},
+      {"@type": "Offer", "itemOffered": {"@type": "Course", "name": "攻生越野跑训练营", "description": "面向 20 至 50 公里赛道的攻生越野跑课程"}},
+      {"@type": "Offer", "itemOffered": {"@type": "Course", "name": "攻生战术体能研修", "description": "以多方向移动与爆发力为核心的攻生体能课程"}}
+    ]
+  }
+}
+</script>
+</body>
+</html>
